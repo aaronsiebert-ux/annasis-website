@@ -673,7 +673,7 @@
             options: function (a) {
                 var cur = a.type === 'school' ? 'our current SIS' : 'what we run today';
                 return [
-                    { v: 'beside', l: 'Add Power-ups beside ' + cur + ' now' },
+                    { v: 'beside', l: 'Add Electives beside ' + cur + ' now' },
                     { v: 'later', l: 'Start beside ' + cur + ', full switch later' },
                     { v: 'full', l: 'Full switch to one system' },
                     { v: 'explore', l: 'Just exploring' }
@@ -846,14 +846,14 @@
             res = {
                 id: 'full-os',
                 title: 'Complete — the full school operating system',
-                body: 'Go Complete and run the school on one platform: Core SIS plus seven Power-ups on one student and family record — from Admissions, Attendance, and Gradebook in Core SIS to Tuition & Fundraising, events, the store, and athletics. Families and Faculty get one campus experience; the office keeps QuickBooks as books of record.',
+                body: 'Go Complete and run the school on one platform: Core SIS plus seven Electives on one student and family record — from Admissions, Attendance, and Gradebook in Core SIS to Tuition & Fundraising, events, the store, and athletics. Families and Faculty get one campus experience; the office keeps QuickBooks as books of record.',
                 modules: [C.coresis, C.tuition, C.events, C.store, C.athletics]
             };
         } else if (sisPicked.length) {
             res = {
                 id: 'beside-sis',
                 title: 'Start beside ' + sisName + ' with ' + top,
-                body: 'Keep ' + sisName + ' and let AnnaSIS complement it, turning on the Power-ups that fill today’s gaps. Jog before you run' +
+                body: 'Keep ' + sisName + ' and let AnnaSIS complement it, turning on the Electives that fill today’s gaps. Jog before you run' +
                     (a.plan === 'later' ? ' — then grow into the full school operating system when the office is ready.' : '; expand or replace when the office is ready.'),
                 modules: picks.slice(0, 4).map(function (k) { return C[k]; })
             };
@@ -861,12 +861,12 @@
             res = {
                 id: 'start-modules',
                 title: 'Start with ' + top + ' on the school operating system',
-                body: 'Begin with the Power-ups that solve what hurts most today — on one student and family record — and add the rest of the foundation when the office is ready. Jog before you run.',
+                body: 'Begin with the Electives that solve what hurts most today — on one student and family record — and add the rest of the foundation when the office is ready. Jog before you run.',
                 modules: picks.slice(0, 4).map(function (k) { return C[k]; })
             };
         }
-        if (has(pain, 'addons')) { res.body += ' Scale up, not over — when you need more, you add a Power-up instead of switching systems.'; }
-        if (a.when === 'term') { res.body += ' Scope a first site to the Power-ups the office will run this term.'; }
+        if (has(pain, 'addons')) { res.body += ' Scale up, not over — when you need more, you add an Elective instead of switching systems.'; }
+        if (a.when === 'term') { res.body += ' Scope a first site to the Electives the office will run this term.'; }
         res.links = [
             { label: 'Explore the system', href: u.education }, { label: 'Events', href: u.events },
             { label: 'Store', href: u.ecommerce }, { label: 'Integrations', href: u.integrations }, { label: 'The Difference', href: u.different }
@@ -1161,14 +1161,14 @@
             quiz: {
                 topic: 'Fit quiz',
                 keywords: ['quiz', 'are we a fit', 'good fit', 'right for us', 'fit for', 'assessment', 'fit'],
-                text: 'The “Are we a fit?” quiz is six quick questions — what you run today, what hurts, and how you would like to start. You get a tailored recommendation of Core SIS and Power-ups at the end.',
+                text: 'The “Are we a fit?” quiz is six quick questions — what you run today, what hurts, and how you would like to start. You get a tailored recommendation of Core SIS and Electives at the end.',
                 links: [],
                 action: 'quiz' // off fit.html: "Start the quiz" button; on fit.html: closes chat and jumps to the quiz
             },
             sis: {
                 topic: 'Current SIS',
                 keywords: ['current sis', 'my sis', 'our sis', 'existing', 'sis', 'student information system', 'facts', 'renweb', 'classreach', 'sycamore', 'gradelink', 'alma', 'veracross', 'blackbaud', 'rediker', 'jupiter', 'replace', 'switch', 'sit beside', 'alongside', 'work with', 'keep our', 'rip out'],
-                text: 'Yes — AnnaSIS connects to the student information system you run today and turns on the Power-ups your current system leaves to spreadsheets and side tools: event registration, the store, athletics eligibility, forms and approvals, and uniform exchange. No forced switch, no big-bang cutover. When the office is ready for a fuller move, we plan the handoff together — on your timeline. Jog before you run.',
+                text: 'Yes — AnnaSIS connects to the student information system you run today and turns on the Electives your current system leaves to spreadsheets and side tools: event registration, the store, athletics eligibility, forms and approvals, and uniform exchange. No forced switch, no big-bang cutover. When the office is ready for a fuller move, we plan the handoff together — on your timeline. Jog before you run.',
                 links: [{ label: 'Integrations', href: U.integrations }, { label: 'Take the fit quiz', href: U.quiz }]
             },
             data: {
@@ -1192,7 +1192,7 @@
             quickbooks: {
                 topic: 'QuickBooks',
                 keywords: ['quickbooks', 'accounting', 'ledger', 'accountant', 'bookkeeping', 'books of record', 'qbo'],
-                text: 'Keep QuickBooks as your books of record. The Tuition & Fundraising Power-up syncs school operations to QuickBooks Online automatically, with a file export for offices on QuickBooks Desktop. We do not replace the accountant’s general ledger — we stop the office from typing the same family three times.',
+                text: 'Keep QuickBooks as your books of record. The Tuition & Fundraising Elective syncs school operations to QuickBooks Online automatically, with a file export for offices on QuickBooks Desktop. We do not replace the accountant’s general ledger — we stop the office from typing the same family three times.',
                 links: [{ label: 'Integrations', href: U.integrations }]
             },
             workspace: {
@@ -1204,7 +1204,7 @@
             events: {
                 topic: 'Events',
                 keywords: ['event', 'registration', 'register', 'ticket', 'ticketing', 'eventbrite', 'conference', 'convention', 'check-in', 'checkin', 'exhibitor', 'fundraiser', 'plays', 'enrichment'],
-                text: 'AnnaSIS event registration covers sports, plays, camps, enrichment, games, fundraising events and galas (auctions, dinners, golf tournaments, fun runs), church programs, conferences, and conventions — registration and ticketing for paid and free events, check-in and scheduling, exhibitor and add-on paths where your event needs them, and fundraising with sponsor invites and round-up beside payments. For schools it stays on the same student and family record as tuition & billing — no leakage to outside ticketing sites. Every transaction, a chance to give: with our optional fundraising Power-up, people who register see a simple way to support the organization’s goals in the same moment.',
+                text: 'AnnaSIS event registration covers sports, plays, camps, enrichment, games, fundraising events and galas (auctions, dinners, golf tournaments, fun runs), church programs, conferences, and conventions — registration and ticketing for paid and free events, check-in and scheduling, exhibitor and add-on paths where your event needs them, and fundraising with sponsor invites and round-up beside payments. For schools it stays on the same student and family record as tuition & billing — no leakage to outside ticketing sites. Every transaction, a chance to give: with our optional fundraising Elective, people who register see a simple way to support the organization’s goals in the same moment.',
                 links: [{ label: 'See Events', href: U.events }]
             },
             camps: {
@@ -1222,19 +1222,19 @@
             store: {
                 topic: 'Store',
                 keywords: ['store', 'shop', 'ecommerce', 'e-commerce', 'shopify', 'merch', 'merchandise', 'spirit wear', 'checkout', 'buy', 'purchase', 'books', 'point of sale', 'pos', 'concessions', 'concession stand', 'in person', 'register', 'pop-up'],
-                text: 'The AnnaSIS Store sells uniforms, books, trips, and fees on the family system — not a volunteer online store the office reconciles at night. One store for online and in person: point of sale rings up sales at the campus store counter, concessions, events and pop-ups from the same catalog and inventory, and every purchase lands on the family beside tuition & billing. Every transaction, a chance to give: with our optional fundraising Power-up, shoppers see a simple way to support the school’s or organization’s goals in the same moment. Camps, churches, and event programs use the same institutional store for merch, resource tables, and add-ons.',
+                text: 'The AnnaSIS Store sells uniforms, books, trips, and fees on the family system — not a volunteer online store the office reconciles at night. One store for online and in person: point of sale rings up sales at the campus store counter, concessions, events and pop-ups from the same catalog and inventory, and every purchase lands on the family beside tuition & billing. Every transaction, a chance to give: with our optional fundraising Elective, shoppers see a simple way to support the school’s or organization’s goals in the same moment. Camps, churches, and event programs use the same institutional store for merch, resource tables, and add-ons.',
                 links: [{ label: 'See Store', href: U.ecommerce }]
             },
             aid: {
                 topic: 'Scholarships & Aid + SGO',
                 keywords: ['sgo', 'scholarship granting organization', 'financial aid', 'tuition assistance', 'scholarship', 'aid application', 'grant', 'need-based aid', 'scholarship fund'],
-                text: 'Scholarships & Aid + SGO is a Power-up. Families apply once for tuition assistance and scholarships for every sibling, and the school reviews the application information and records each award. Awards post to the family account as named funds, so tuition due drops where families pay, and the school sees what each aid and scholarship fund has awarded. For several schools, it also runs a shared scholarship program or Scholarship Granting Organization (SGO): families apply once, a named reviewer records each award, the award posts to the household bill, and gifts, awards and SGO reports come from the same records.',
+                text: 'Scholarships & Aid + SGO is an Elective. Families apply once for tuition assistance and scholarships for every sibling, and the school reviews the application information and records each award. Awards post to the family account as named funds, so tuition due drops where families pay, and the school sees what each aid and scholarship fund has awarded. For several schools, it also runs a shared scholarship program or Scholarship Granting Organization (SGO): families apply once, a named reviewer records each award, the award posts to the household bill, and gifts, awards and SGO reports come from the same records.',
                 links: [{ label: 'See Scholarships & Aid + SGO', href: U.education + '#aid' }, { label: 'Request a meeting', href: U.contact }]
             },
             league: {
                 topic: 'League',
                 keywords: ['league', 'leagues', 'athletic league', 'sports league', 'tournament', 'season', 'clinic', 'cross-campus league', 'shared activities'],
-                text: 'League is a Power-up for shared leagues and activities across independent schools. Create a shared tournament, clinic or season registration that families from every member school join from their household account, with fees on the bill or at checkout. Each school keeps its own board and operations, and the league runs from one multi-school view.',
+                text: 'League is an Elective for shared leagues and activities across independent schools. Create a shared tournament, clinic or season registration that families from every member school join from their household account, with fees on the bill or at checkout. Each school keeps its own board and operations, and the league runs from one multi-school view.',
                 links: [{ label: 'See League', href: U.education + '#league' }, { label: 'How Network works', href: 'network.html' }, { label: 'Request a meeting', href: U.contact }]
             },
             uniforms: {
@@ -1246,13 +1246,13 @@
             pricing: {
                 topic: 'Pricing',
                 keywords: ['price', 'pricing', 'cost', 'how much', 'expensive', 'cheap', 'budget', 'add-on', 'addon', 'per student'],
-                text: 'Pricing is discussed in conversation, so it fits Core SIS and the Power-ups your office will actually run. One system, two ways to start — go all in with Complete at one scalable price, or start lean with Core SIS and power up as you grow. Talk with Sales for specifics.',
+                text: 'Pricing is discussed in conversation, so it fits Core SIS and the Electives your office will actually run. One system, two ways to start — go all in with Complete at one scalable price, or start lean with Core SIS and add Electives as you grow. Talk with Sales for specifics.',
                 links: [{ label: 'Talk with Sales', href: U.contact }, { label: 'Take the fit quiz', href: U.quiz }],
                 action: 'pricing' // asks tools → org type → size first, then this text + lead form
             },
             coresis: {
                 topic: 'Core SIS',
-                keywords: ['core sis', 'core', 'base sis', 'base', 'power-up', 'power-ups', 'power up', 'power ups', 'attendance', 'bell schedule', 'class schedule', 'scheduler', 'discipline', 'behavior', 'family record', 'household', 'multi-campus', 'multi campus', 'second campus', 'campus'],
+                keywords: ['core sis', 'core', 'base sis', 'base', 'elective', 'electives', 'add-on', 'add-ons', 'attendance', 'bell schedule', 'class schedule', 'scheduler', 'discipline', 'behavior', 'family record', 'household', 'multi-campus', 'multi campus', 'second campus', 'campus'],
                 text: 'Core SIS is one student and family system: the family record (including a second campus with multi-campus support), Admissions and re-enrollment, Attendance, class and bell schedules, Gradebook, report cards, transcripts, the Parent portal and communication, health records and medical notes, and the discipline log. Scheduler and Student locator keep the office current on where Students are during the day.',
                 links: [{ label: 'Explore the system', href: U.education }]
             },
@@ -1271,7 +1271,7 @@
             tuition: {
                 topic: 'Tuition & Fundraising',
                 keywords: ['tuition', 'billing', 'invoice', 'payment plan', 'payment', 'pay', 'ach', 'stripe', 'finance', 'fees'],
-                text: 'Tuition & Fundraising is one Power-up: payment plans, invoices, incidental billing, online payments, and family-portal pay, plus one-time and recurring giving. Where paying and giving meet: one-time and recurring gifts appear right at checkout, and every dollar lands on the same family record your office already uses.',
+                text: 'Tuition & Fundraising is one Elective: payment plans, invoices, incidental billing, online payments, and family-portal pay, plus one-time and recurring giving. Where paying and giving meet: one-time and recurring gifts appear right at checkout, and every dollar lands on the same family record your office already uses.',
                 links: [{ label: 'Explore the system', href: U.education }]
             },
             health: {
@@ -1295,13 +1295,13 @@
             fundraising: {
                 topic: 'Fundraising',
                 keywords: ['donation', 'donate', 'fundraising', 'fundraise', 'giving', 'give', 'sponsor', 'campaign', 'round-up', 'round up', 'goal', 'annual fund'],
-                text: 'Every transaction, a chance to give: families pay tuition, buy from the store, or register for events and see a simple way to support the school’s goals in the same moment. Fundraising is part of the Tuition & Fundraising Power-up, with giving features designed to make giving easy: one-time and recurring giving offered during every transaction; round-up campaigns to one or multiple funds (including round-up on store purchases); giving leaderboards; and goal meters that show dollars raised and percent to goal. Sponsor invites let families, staff, and others invite sponsors for students, events, and similar participants.',
+                text: 'Every transaction, a chance to give: families pay tuition, buy from the store, or register for events and see a simple way to support the school’s goals in the same moment. Fundraising is part of the Tuition & Fundraising Elective, with giving features designed to make giving easy: one-time and recurring giving offered during every transaction; round-up campaigns to one or multiple funds (including round-up on store purchases); giving leaderboards; and goal meters that show dollars raised and percent to goal. Sponsor invites let families, staff, and others invite sponsors for students, events, and similar participants.',
                 links: [{ label: 'Explore the system', href: U.education }]
             },
             partnership: {
                 topic: 'Partnership & onboarding',
                 keywords: ['implementation support', 'implementation', 'onboarding', 'training', 'partner', 'partnership', 'roadmap', 'go-live', 'go live'],
-                text: 'Implementation and support are part of how AnnaSIS works — mapping your real programs, registration flows, and store needs, then staying available as seasons change. We share where the product is going, listen to what offices need next, and ship in the open. Jog before you run — Power-ups when you are ready.',
+                text: 'Implementation and support are part of how AnnaSIS works — mapping your real programs, registration flows, and store needs, then staying available as seasons change. We share where the product is going, listen to what offices need next, and ship in the open. Jog before you run — Electives when you are ready.',
                 links: [{ label: 'Partnership', href: U.partner }]
             },
             about: {
@@ -1313,7 +1313,7 @@
             what: {
                 topic: 'What is AnnaSIS?',
                 keywords: ['what is annasis', 'what is it', 'what do you do', 'what does annasis', 'overview', 'school operating system', 'operating system', 'explain', 'annasis'],
-                text: 'AnnaSIS is a school operating system for private education — not just a student information system. Core SIS plus seven Power-ups share one student and family record: Core SIS (family record, Admissions, Attendance, schedules, Gradebook, report cards, transcripts, Parent portal and communication, health records and medical notes, and discipline log), then Power-ups for Tuition & Fundraising, the store, event registration, athletics eligibility & workflows, Scholarships & Aid + SGO, League (shared leagues and activities across schools), and uniform exchange. Tuition & Fundraising syncs to QuickBooks. Schools have customers — Families and Faculty — and the same platform also powers Events, Store, Camps, and Churches.',
+                text: 'AnnaSIS is a school operating system for private education — not just a student information system. Core SIS plus seven Electives share one student and family record: Core SIS (family record, Admissions, Attendance, schedules, Gradebook, report cards, transcripts, Parent portal and communication, health records and medical notes, and discipline log), then Electives for Tuition & Fundraising, the store, event registration, athletics eligibility & workflows, Scholarships & Aid + SGO, League (shared leagues and activities across schools), and uniform exchange. Tuition & Fundraising syncs to QuickBooks. Schools have customers — Families and Faculty — and the same platform also powers Events, Store, Camps, and Churches.',
                 links: [{ label: 'Explore the system', href: U.education }, { label: 'The Difference', href: U.different }]
             },
             // Support path: customer? → category → description + contact (type: 'support').
@@ -1710,7 +1710,7 @@
             var toolStep = QUIZ.filter(function (s) { return s.id === 'tools'; })[0];
             var typeStep = QUIZ.filter(function (s) { return s.id === 'type'; })[0];
             var sizeStep = QUIZ.filter(function (s) { return s.id === 'size'; })[0];
-            say('Happy to help with pricing. It’s tailored to the Power-ups you’ll actually run, so three quick questions first. What do you use today? Pick all that apply.');
+            say('Happy to help with pricing. It’s tailored to the Electives you’ll actually run, so three quick questions first. What do you use today? Pick all that apply.');
             askChoice({
                 multi: true,
                 label: 'What do you use today?',
