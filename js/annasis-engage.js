@@ -846,7 +846,7 @@
             res = {
                 id: 'full-os',
                 title: 'Complete — the full school operating system',
-                body: 'Go Complete and run the school on one platform: Core SIS plus six Electives on one student and family record — from Admissions, Attendance, and Gradebook in Core SIS to Tuition & Fundraising, events, the store, and athletics. Families and Faculty get one campus experience; the office keeps QuickBooks as books of record.',
+                body: 'Go Complete and run the school on one platform: Core SIS plus seven Electives on one student and family record — from Admissions, Attendance, and Gradebook in Core SIS to Tuition & Fundraising, events, the store, and athletics. Families and Faculty get one campus experience; the office keeps QuickBooks as books of record.',
                 modules: [C.coresis, C.tuition, C.events, C.store, C.athletics]
             };
         } else if (sisPicked.length) {
@@ -1142,7 +1142,7 @@
             { label: 'Events', intent: 'events' },
             { label: 'Camps', intent: 'camps' },
             { label: 'Store', intent: 'store' },
-            { label: 'SGO', intent: 'aid' },
+            { label: 'SGO', intent: 'sgo' },
             { label: 'Pricing', intent: 'pricing' },
             { label: 'Take the fit quiz', intent: 'quiz' },
             { label: 'Book a meeting', intent: 'demo' },
@@ -1224,11 +1224,17 @@
                 text: 'The AnnaSIS Store sells uniforms, books, trips, and fees on the family system — not a volunteer online store the office reconciles at night. One store for online and in person: point of sale rings up sales at the campus store counter, concessions, events and pop-ups from the same catalog and inventory, and every purchase lands on the family beside tuition & billing. Every transaction, a chance to give: with our optional fundraising Elective, shoppers see a simple way to support the school’s or organization’s goals in the same moment. Camps, churches, and event programs use the same institutional store for merch, resource tables, and add-ons.',
                 links: [{ label: 'See Store', href: U.ecommerce }]
             },
+            sgo: {
+                topic: 'SGO',
+                keywords: ['sgo', 'scholarship granting organization', 'scholarship granting organizations', 'sgo software', 'sgo framework', 'tax credit scholarship', 'education freedom tax credit'],
+                text: 'SGO is a standalone Elective. The AnnaSIS SGO framework establishes a workflow for supporting small to large Scholarship Granting Organizations donations and awards, with all the necessary tools to support a minimized workflow for private and larger publicly shared SGOs. One school or a connected network of independent schools can track gifts, accept one household application, record awards by a named reviewer, post awards directly to the family tuition bill, and run SGO reports from the same records.',
+                links: [{ label: 'See SGO', href: U.education + '#sgo' }, { label: 'See Network', href: 'network.html' }, { label: 'Request a meeting', href: U.contact }]
+            },
             aid: {
-                topic: 'Scholarships & Aid + SGO',
-                keywords: ['sgo', 'scholarship granting organization', 'financial aid', 'tuition assistance', 'scholarship', 'aid application', 'grant', 'need-based aid', 'scholarship fund'],
-                text: 'Scholarships & Aid + SGO is an Elective. Families apply once for tuition assistance and scholarships for every sibling, and the school reviews the application information and records each award. Awards post to the family account as named funds, so tuition due drops where families pay, and the school sees what each aid and scholarship fund has awarded. For several schools, it also runs a shared scholarship program or Scholarship Granting Organization (SGO): families apply once, a named reviewer records each award, the award posts to the household bill, and gifts, awards and SGO reports come from the same records.',
-                links: [{ label: 'See Scholarships & Aid + SGO', href: U.education + '#aid' }, { label: 'Request a meeting', href: U.contact }]
+                topic: 'Scholarships & Aid',
+                keywords: ['financial aid', 'tuition assistance', 'scholarship', 'aid application', 'grant', 'need-based aid', 'scholarship fund'],
+                text: 'Scholarships & Aid is an Elective. Families apply once for tuition assistance and scholarships for every sibling, and the school reviews the application information and records each award. Awards post to the family account as named funds, so tuition due drops where families pay, and the school sees what each aid and scholarship fund has awarded.',
+                links: [{ label: 'See Scholarships & Aid', href: U.education + '#aid' }, { label: 'Request a meeting', href: U.contact }]
             },
             uniforms: {
                 topic: 'Uniform exchange',
@@ -1306,7 +1312,7 @@
             what: {
                 topic: 'What is AnnaSIS?',
                 keywords: ['what is annasis', 'what is it', 'what do you do', 'what does annasis', 'overview', 'school operating system', 'operating system', 'explain', 'annasis'],
-                text: 'AnnaSIS is a school operating system for private education — not just a student information system. Core SIS plus six Electives share one student and family record: Core SIS (family record, Admissions, Attendance, schedules, Gradebook, report cards, transcripts, Parent portal and communication, health records and medical notes, and discipline log), then Electives for Tuition & Fundraising, the store, event registration, athletics eligibility & workflows, Scholarships & Aid + SGO, and uniform exchange. Tuition & Fundraising syncs to QuickBooks. Schools have customers — Families and Faculty — and the same platform also powers Events, Store, Camps, and Churches.',
+                text: 'AnnaSIS is a school operating system for private education — not just a student information system. Core SIS plus seven Electives share one student and family record: Core SIS (family record, Admissions, Attendance, schedules, Gradebook, report cards, transcripts, Parent portal and communication, health records and medical notes, and discipline log), then Electives for Tuition & Fundraising, the store, event registration, athletics eligibility & workflows, Scholarships & Aid, SGO, and uniform exchange. Tuition & Fundraising syncs to QuickBooks. Schools have customers — Families and Faculty — and the same platform also powers Events, Store, Camps, and Churches.',
                 links: [{ label: 'Explore the system', href: U.education }, { label: 'The Difference', href: U.different }]
             },
             // Support path: customer? → category → description + contact (type: 'support').
@@ -1328,7 +1334,7 @@
             network: {
                 topic: 'Network',
                 keywords: ['network', 'cross-campus', 'cross campus', 'operator', 'school system', 'member schools', 'multiple schools', 'shared programs'],
-                text: 'With AnnaSIS Network, a School System or Operator publishes shared programs — events, a school store, and Scholarships & Aid + SGO — while each member school stays independent and families join from their own school account.',
+                text: 'With AnnaSIS Network, a School System or Operator publishes shared programs — events, a school store, Scholarships & Aid, and SGO — while each member school stays independent and families join from their own school account.',
                 links: [{ label: 'See Network', href: 'network.html' }, { label: 'Talk with Sales', href: U.contact }]
             },
             thanks: {
@@ -1909,8 +1915,8 @@
         }
         var NET_Q = [
             { label: 'Have you started your SGO?', topic: 'Network: SGO',
-              yes: { text: 'Great. Scholarships & Aid + SGO is built for that. Here is how one scholarship program can run across every member school, with awards on each family’s own bill.', links: [{ label: 'Scholarships & Aid + SGO', href: 'education.html#aid' }, { label: 'Talk with Sales', href: U.contact }] },
-              no: { text: 'No problem. Scholarships & Aid + SGO is built for that. Start with how an SGO and scholarship program can run across campuses, then take the fit quiz for a tailored starting point.', links: [{ label: 'Scholarships & Aid + SGO', href: 'education.html#aid' }, { label: 'Take the fit quiz', href: U.quiz }] } },
+              yes: { text: 'Great. Our SGO Elective is built for that — supporting private and larger publicly shared SGOs across member schools, with donations, applications, named-reviewer awards, and SGO reports on one record.', links: [{ label: 'See SGO', href: 'education.html#sgo' }, { label: 'Talk with Sales', href: U.contact }] },
+              no: { text: 'No problem. Our SGO Elective establishes a minimized workflow for small to large SGOs. See how SGO works across campuses, then take the fit quiz for a tailored starting point.', links: [{ label: 'See SGO', href: 'education.html#sgo' }, { label: 'Take the fit quiz', href: U.quiz }] } },
             { label: 'Running a store or events today?', topic: 'Network: Store & events',
               yes: { text: 'Publish once and let every member school’s families register or order from their own account.', links: [{ label: 'Events', href: 'network.html#use-events' }, { label: 'Store', href: 'network.html#use-store' }, { label: 'Talk with Sales', href: U.contact }] },
               no: { text: 'Events and a school store are quick wins to share across schools. The fit quiz will suggest where to start.', links: [{ label: 'Events', href: 'network.html#use-events' }, { label: 'Take the fit quiz', href: U.quiz }] } }
