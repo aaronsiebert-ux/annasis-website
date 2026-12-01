@@ -743,7 +743,7 @@
             events: M('Event registration', 'Sports, plays, camps, enrichment, games, and fundraisers — register and pay on the school system with transparent options that scale with you.', u.events, 'See Events'),
             store: M('Store', 'Uniforms, books, trips, and fees online and at point of sale, on the family system beside tuition & billing — one set of numbers to report from.', u.ecommerce, 'See Store'),
             athletics: M('Athletics eligibility & workflows', 'Clearance, waivers, and consents with serial or parallel approvals — without a bolt-on forms product.', u.education, 'Explore the system'),
-            tuition: M('Tuition & Fundraising', 'Payment plans, invoices, and online payments, plus giving features designed to make giving easy: one-time and recurring options at every transaction, round-up campaigns, leaderboards, and goal meters — with accounting that syncs to QuickBooks.', u.education, 'Explore the system'),
+            tuition: M('Tuition & Fundraising', 'Payment plans, invoices, and online payments, plus giving features designed to make giving easy: one-time and recurring options at every transaction, leaderboards, and goal meters — with accounting that syncs to QuickBooks.', u.education, 'Explore the system'),
             reporting: M('Analytics & dashboards', 'A clear view for the office without exporting to five spreadsheets.', u.education, 'Explore the system'),
             coresis: M('Core SIS', 'One student and family record — family record (including multi-campus), Admissions and re-enrollment, Attendance, class and bell schedules, Gradebook, report cards, transcripts, one Parent portal with email and SMS communication — no required app — health records and medical notes, and discipline log.', u.education, 'Explore the system')
         };
@@ -775,11 +775,11 @@
                 events: {
                     id: 'events',
                     title: 'Event registration + fundraising beside what you run',
-                    body: 'Run the calendar in one place: registration and ticketing for paid and free events, check-in and scheduling, exhibitor and add-on paths where your event needs them, and fundraising with sponsor invites and round-up beside payments — not in a separate stack.',
+                    body: 'Run the calendar in one place: registration and ticketing for paid and free events, check-in and scheduling, exhibitor and add-on paths where your event needs them, and fundraising with sponsor invites beside payments — not in a separate stack.',
                     modules: [
                         M('Registration & ticketing', 'Paid and free events, capacity, payments, and the details your office collects.', u.events, 'See Events'),
                         M('Check-in & scheduling', 'Door lists, sessions, and room-level detail on the same records as registration.', u.events, 'See Events'),
-                        M('Fundraising beside registration', 'Sponsor invites for attendees and round-up when store or checkout paths run.', u.events, 'See Events'),
+                        M('Fundraising beside registration', 'Sponsor invites for attendees and giving options when checkout paths run.', u.events, 'See Events'),
                         M('Event & program add-ons', 'Conference merch, resource tables, and ticketed-event extras beside registration.', u.ecommerce, 'See Store')
                     ]
                 },
@@ -789,7 +789,7 @@
                     body: 'Run the season in one place: online registration for day, overnight, and multi-session programs; a real camp store; attendance and check-in paths; and fundraising built into your programs.',
                     modules: [
                         M('Registration & program signups', 'Day camps, overnight sessions, and multi-week summers — paid and free paths, capacity, and waivers where you need them.', u.camps, 'See Camps'),
-                        M('Camp store & e-commerce', 'Merch, apparel, gear lists, and program materials — with optional round-up at checkout.', u.ecommerce, 'See Store'),
+                        M('Camp store & e-commerce', 'Merch, apparel, gear lists, and program materials — all on the family record.', u.ecommerce, 'See Store'),
                         M('Attendance & check-in', 'Tied to the same people and program records you use for registration.', u.camps, 'See Camps'),
                         M('Fundraising & campaign gifts', 'Scholarships, season campaigns, and sponsor invites for campers.', u.camps, 'See Camps')
                     ]
@@ -800,7 +800,7 @@
                     body: 'Run the ministry year in one place: event management for conferences, large events, and multi-session programs; online giving and fundraising; check-in for kids and volunteers; and a real store for merch and resources.',
                     modules: [
                         M('Event management', 'Conferences, life groups, camps, VBS, classes, sports, and midweek — paid and free signups.', u.events, 'See Events'),
-                        M('Online giving & fundraising', 'One-time and recurring giving, round-up campaigns, leaderboards, goal meters, and sponsor invites.', u.churches, 'See Churches'),
+                        M('Online giving & fundraising', 'One-time and recurring giving, leaderboards, goal meters, and sponsor invites.', u.churches, 'See Churches'),
                         M('Check-in', 'Kids, families, and volunteers — tied to the same people and program records.', u.churches, 'See Churches'),
                         M('Store & e-commerce', 'Merch, resource tables, books, and program materials.', u.ecommerce, 'See Store')
                     ]
@@ -808,10 +808,10 @@
                 store: {
                     id: 'store',
                     title: 'An institutional store beside registration and giving',
-                    body: 'Sell uniforms, merch, materials, and add-ons on one institutional store — with round-up and sponsorship giving beside everyday checkout, not a separate online store for every table.',
+                    body: 'Sell uniforms, merch, materials, and add-ons on one institutional store — with sponsorship giving beside everyday checkout, not a separate online store for every table.',
                     modules: [
                         M('Institutional store', 'Stores and uniform shops, camp merch, church bookstores, and event add-ons — online and in person with point of sale.', u.ecommerce, 'See Store'),
-                        M('Round-up & sponsor giving', 'Optional round-up at checkout plus sponsor invites beside donations.', u.ecommerce, 'See Store'),
+                        M('Sponsor & checkout giving', 'One-time and recurring giving options plus sponsor invites beside store checkout.', u.ecommerce, 'See Store'),
                         M('Event & program add-ons', 'Resource tables, conference merch, and camp session add-ons beside registration.', u.events, 'See Events')
                     ]
                 }
@@ -1204,13 +1204,13 @@
             events: {
                 topic: 'Events',
                 keywords: ['event', 'registration', 'register', 'ticket', 'ticketing', 'eventbrite', 'conference', 'convention', 'check-in', 'checkin', 'exhibitor', 'fundraiser', 'plays', 'enrichment'],
-                text: 'AnnaSIS event registration covers sports, plays, camps, enrichment, games, fundraising events and galas (auctions, dinners, golf tournaments, fun runs), church programs, conferences, and conventions — registration and ticketing for paid and free events, check-in and scheduling, exhibitor and add-on paths where your event needs them, and fundraising with sponsor invites and round-up beside payments. For schools it stays on the same student and family record as tuition & billing — no leakage to outside ticketing sites. Every transaction, a chance to give: with our optional fundraising Elective, people who register see a simple way to support the organization’s goals in the same moment.',
+                text: 'AnnaSIS event registration covers sports, plays, camps, enrichment, games, fundraising events and galas (auctions, dinners, golf tournaments, fun runs), church programs, conferences, and conventions — registration and ticketing for paid and free events, check-in and scheduling, exhibitor and add-on paths where your event needs them, and fundraising with sponsor invites beside payments. For schools it stays on the same student and family record as tuition & billing — no leakage to outside ticketing sites. Every transaction, a chance to give: with our optional fundraising Elective, people who register see a simple way to support the organization’s goals in the same moment.',
                 links: [{ label: 'See Events', href: U.events }]
             },
             camps: {
                 topic: 'Camps',
                 keywords: ['camp', 'summer', 'overnight', 'day camp', 'camper', 'session'],
-                text: 'AnnaSIS is one-stop for camps: online registration for day, overnight, and multi-session programs; a real camp store for merch and materials; attendance and check-in paths; and fundraising — including sponsor invites for campers and round-up on camp store purchases. Forms and health information parents provide before camp ride the same registration path.',
+                text: 'AnnaSIS is one-stop for camps: online registration for day, overnight, and multi-session programs; a real camp store for merch and materials; attendance and check-in paths; and fundraising — including sponsor invites for campers. Forms and health information parents provide before camp ride the same registration path.',
                 links: [{ label: 'See Camps', href: U.camps }]
             },
             churches: {
@@ -1294,8 +1294,8 @@
             },
             fundraising: {
                 topic: 'Fundraising',
-                keywords: ['donation', 'donate', 'fundraising', 'fundraise', 'giving', 'give', 'sponsor', 'campaign', 'round-up', 'round up', 'goal', 'annual fund'],
-                text: 'Every transaction, a chance to give: families pay tuition, buy from the store, or register for events and see a simple way to support the school’s goals in the same moment. Fundraising is part of the Tuition & Fundraising Elective, with giving features designed to make giving easy: one-time and recurring giving offered during every transaction; round-up campaigns to one or multiple funds (including round-up on store purchases); giving leaderboards; and goal meters that show dollars raised and percent to goal. Sponsor invites let families, staff, and others invite sponsors for students, events, and similar participants.',
+                keywords: ['donation', 'donate', 'fundraising', 'fundraise', 'giving', 'give', 'sponsor', 'campaign', 'goal', 'annual fund'],
+                text: 'Every transaction, a chance to give: families pay tuition, buy from the store, or register for events and see a simple way to support the school’s goals in the same moment. Fundraising is part of the Tuition & Fundraising Elective, with giving features designed to make giving easy: one-time and recurring giving offered during every transaction; giving leaderboards; and goal meters that show dollars raised and percent to goal. Sponsor invites let families, staff, and others invite sponsors for students, events, and similar participants.',
                 links: [{ label: 'Explore the system', href: U.education }]
             },
             partnership: {
