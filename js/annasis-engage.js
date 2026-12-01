@@ -846,7 +846,7 @@
             res = {
                 id: 'full-os',
                 title: 'Complete — the full school operating system',
-                body: 'Go Complete and run the school on one platform: Core SIS plus seven Electives on one student and family record — from Admissions, Attendance, and Gradebook in Core SIS to Tuition & Fundraising, events, the store, and athletics. Families and Faculty get one campus experience; the office keeps QuickBooks as books of record.',
+                body: 'Go Complete and run the school on one platform: Core SIS plus six Electives on one student and family record — from Admissions, Attendance, and Gradebook in Core SIS to Tuition & Fundraising, events, the store, and athletics. Families and Faculty get one campus experience; the office keeps QuickBooks as books of record.',
                 modules: [C.coresis, C.tuition, C.events, C.store, C.athletics]
             };
         } else if (sisPicked.length) {
@@ -1142,7 +1142,6 @@
             { label: 'Events', intent: 'events' },
             { label: 'Camps', intent: 'camps' },
             { label: 'Store', intent: 'store' },
-            { label: 'League', intent: 'league' },
             { label: 'SGO', intent: 'aid' },
             { label: 'Pricing', intent: 'pricing' },
             { label: 'Take the fit quiz', intent: 'quiz' },
@@ -1231,12 +1230,6 @@
                 text: 'Scholarships & Aid + SGO is an Elective. Families apply once for tuition assistance and scholarships for every sibling, and the school reviews the application information and records each award. Awards post to the family account as named funds, so tuition due drops where families pay, and the school sees what each aid and scholarship fund has awarded. For several schools, it also runs a shared scholarship program or Scholarship Granting Organization (SGO): families apply once, a named reviewer records each award, the award posts to the household bill, and gifts, awards and SGO reports come from the same records.',
                 links: [{ label: 'See Scholarships & Aid + SGO', href: U.education + '#aid' }, { label: 'Request a meeting', href: U.contact }]
             },
-            league: {
-                topic: 'League',
-                keywords: ['league', 'leagues', 'athletic league', 'sports league', 'tournament', 'season', 'clinic', 'cross-campus league', 'shared activities'],
-                text: 'League is an Elective for shared leagues and activities across independent schools. Create a shared tournament, clinic or season registration that families from every member school join from their household account, with fees on the bill or at checkout. Each school keeps its own board and operations, and the league runs from one multi-school view.',
-                links: [{ label: 'See League', href: U.education + '#league' }, { label: 'How Network works', href: 'network.html' }, { label: 'Request a meeting', href: U.contact }]
-            },
             uniforms: {
                 topic: 'Uniform exchange',
                 keywords: ['uniform', 'uniform exchange', 'used uniform', 'swap', 'exchange', 'facebook'],
@@ -1313,7 +1306,7 @@
             what: {
                 topic: 'What is AnnaSIS?',
                 keywords: ['what is annasis', 'what is it', 'what do you do', 'what does annasis', 'overview', 'school operating system', 'operating system', 'explain', 'annasis'],
-                text: 'AnnaSIS is a school operating system for private education — not just a student information system. Core SIS plus seven Electives share one student and family record: Core SIS (family record, Admissions, Attendance, schedules, Gradebook, report cards, transcripts, Parent portal and communication, health records and medical notes, and discipline log), then Electives for Tuition & Fundraising, the store, event registration, athletics eligibility & workflows, Scholarships & Aid + SGO, League (shared leagues and activities across schools), and uniform exchange. Tuition & Fundraising syncs to QuickBooks. Schools have customers — Families and Faculty — and the same platform also powers Events, Store, Camps, and Churches.',
+                text: 'AnnaSIS is a school operating system for private education — not just a student information system. Core SIS plus six Electives share one student and family record: Core SIS (family record, Admissions, Attendance, schedules, Gradebook, report cards, transcripts, Parent portal and communication, health records and medical notes, and discipline log), then Electives for Tuition & Fundraising, the store, event registration, athletics eligibility & workflows, Scholarships & Aid + SGO, and uniform exchange. Tuition & Fundraising syncs to QuickBooks. Schools have customers — Families and Faculty — and the same platform also powers Events, Store, Camps, and Churches.',
                 links: [{ label: 'Explore the system', href: U.education }, { label: 'The Difference', href: U.different }]
             },
             // Support path: customer? → category → description + contact (type: 'support').
@@ -1335,7 +1328,7 @@
             network: {
                 topic: 'Network',
                 keywords: ['network', 'cross-campus', 'cross campus', 'operator', 'school system', 'member schools', 'multiple schools', 'shared programs'],
-                text: 'With AnnaSIS Network, a School System or Operator publishes shared programs — events, a school store, Scholarships & Aid + SGO and League for shared leagues and activities — while each member school stays independent and families join from their own school account.',
+                text: 'With AnnaSIS Network, a School System or Operator publishes shared programs — events, a school store, and Scholarships & Aid + SGO — while each member school stays independent and families join from their own school account.',
                 links: [{ label: 'See Network', href: 'network.html' }, { label: 'Talk with Sales', href: U.contact }]
             },
             thanks: {
@@ -1918,9 +1911,6 @@
             { label: 'Have you started your SGO?', topic: 'Network: SGO',
               yes: { text: 'Great. Scholarships & Aid + SGO is built for that. Here is how one scholarship program can run across every member school, with awards on each family’s own bill.', links: [{ label: 'Scholarships & Aid + SGO', href: 'education.html#aid' }, { label: 'Talk with Sales', href: U.contact }] },
               no: { text: 'No problem. Scholarships & Aid + SGO is built for that. Start with how an SGO and scholarship program can run across campuses, then take the fit quiz for a tailored starting point.', links: [{ label: 'Scholarships & Aid + SGO', href: 'education.html#aid' }, { label: 'Take the fit quiz', href: U.quiz }] } },
-            { label: 'Does your school play in a cross-campus league?', topic: 'Network: League',
-              yes: { text: 'League brings shared seasons and tournaments that families join from their household account. Let’s talk about your league.', links: [{ label: 'Leagues & shared activities', href: 'network.html#use-leagues' }, { label: 'Talk with Sales', href: U.contact }] },
-              no: { text: 'Shared activities can start small. See how the network works, then take the fit quiz.', links: [{ label: 'How it works', href: 'network.html#how-it-works' }, { label: 'Take the fit quiz', href: U.quiz }] } },
             { label: 'Running a store or events today?', topic: 'Network: Store & events',
               yes: { text: 'Publish once and let every member school’s families register or order from their own account.', links: [{ label: 'Events', href: 'network.html#use-events' }, { label: 'Store', href: 'network.html#use-store' }, { label: 'Talk with Sales', href: U.contact }] },
               no: { text: 'Events and a school store are quick wins to share across schools. The fit quiz will suggest where to start.', links: [{ label: 'Events', href: 'network.html#use-events' }, { label: 'Take the fit quiz', href: U.quiz }] } }
@@ -1946,7 +1936,7 @@
         function startNetworkFlow() {
             store.set(NET_NUDGE_KEY, '1');
             if (panel.hidden) { openChat(false); }
-            say('Looking for a Store, League or SGO that works with your SIS? Pick a question and I’ll point you to the right spot.');
+            say('Looking for a Store or SGO that works with your SIS? Pick a question and I’ll point you to the right spot.');
             netQuestions();
         }
         if (onNetwork) {
@@ -1957,7 +1947,7 @@
                 setTimeout(function () {
                     if (store.get(NET_NUDGE_KEY)) { return; }
                     if (!panel.hidden) { startNetworkFlow(); return; }
-                    nudgeMsg.textContent = 'Want a Store, League or SGO that works with your SIS? How can we help?';
+                    nudgeMsg.textContent = 'Want a Store or SGO that works with your SIS? How can we help?';
                     nudge.hidden = false;
                 }, 12000);
             }
