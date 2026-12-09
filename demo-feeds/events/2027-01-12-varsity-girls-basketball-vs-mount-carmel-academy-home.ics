@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AnnaSIS//Demo Feeds//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lrca-0193-20270112@demo-feeds.annasis
+DTSTAMP:20261209T211150Z
+DTSTART;TZID=America/Los_Angeles:20270112T173000
+DTEND;TZID=America/Los_Angeles:20270112T193000
+SUMMARY:Varsity Girls Basketball: vs Mount Carmel Academy (Home)
+DESCRIPTION:Larkspur Ridge Falcons varsity girls basketball home game again
+ st Mount Carmel Academy.
+LOCATION:LRCA Main Gym\, Larkspur Ridge Christian Academy\, 4100 N Falcon W
+ ay\, Pine Hollow\, WA
+CATEGORIES:Athletics
+STATUS:CONFIRMED
+URL:https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/events/202
+ 7-01-12-varsity-girls-basketball-vs-mount-carmel-academy-home.html
+END:VEVENT
+END:VCALENDAR
