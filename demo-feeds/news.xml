@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Larkspur Ridge Christian Academy News</title>
+    <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html</link>
+    <description>News and announcements from Larkspur Ridge Christian Academy, a fictional PreK-12 private Christian school (AnnaSIS demo data).</description>
+    <language>en-us</language>
+    <copyright>Demo content for AnnaSIS. Fictional school.</copyright>
+    <lastBuildDate>Wed, 09 Dec 2026 20:39:15 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://picsum.photos/seed/lrca-logo/144/144.jpg</url>
+      <title>Larkspur Ridge Christian Academy News</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html</link>
+    </image>
+    <item>
+      <title>Fall Sports Practices Begin Monday</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#fall-sports-practice</link>
+      <guid isPermaLink="false">lrca-news-fall-sports-practice</guid>
+      <pubDate>Mon, 16 Aug 2027 08:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>Fall practices for volleyball, soccer and cross country begin Monday, August 16. All athletes must have a current sports physical and signed forms on file before the first practice. Contact the athletic office with any questions.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-fall-sports-practice/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-fall-sports-practice/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>2027-28 Supply Lists and Back-to-School Dates</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#supply-lists-2027</link>
+      <guid isPermaLink="false">lrca-news-supply-lists-2027</guid>
+      <pubDate>Mon, 02 Aug 2027 10:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Supply lists for the 2027-28 school year are now posted for every grade. Back-to-School Night is August 24, and the first day of school is Wednesday, August 25. Watch your inbox for teacher assignments on August 13.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-supply-lists-2027/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-supply-lists-2027/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Summer Day Camp Hosts 160 Campers</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#summer-vbs-recap</link>
+      <guid isPermaLink="false">lrca-news-summer-vbs-recap</guid>
+      <pubDate>Mon, 12 Jul 2027 09:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>More than 160 campers joined Falcon Day Camp in its first four weeks. Highlights included a trip to Riverfront Park and a week of archery and outdoor skills. Thank you to our high school counselors-in-training.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-summer-vbs-recap/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-summer-vbs-recap/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Falcon Summer Camps Kick Off June 21</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#summer-camps-begin</link>
+      <guid isPermaLink="false">lrca-news-summer-camps-begin</guid>
+      <pubDate>Mon, 14 Jun 2027 09:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Summer camps begin June 21 with sports, STEM, art and worship arts options for students entering grades K-8. Weekly sessions run through August 6. A few spots remain in Robotics Camp and Basketball Skills Camp.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-summer-camps-begin/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-summer-camps-begin/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Last Day of School and Summer Reading List</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#last-day-of-school</link>
+      <guid isPermaLink="false">lrca-news-last-day-of-school</guid>
+      <pubDate>Wed, 09 Jun 2027 15:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Wednesday, June 9, is the last day of school with 11:30 AM dismissal. Summer reading lists and math practice packets are posted for each grade. Report cards will be available in the parent portal on June 18.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-last-day-of-school/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-last-day-of-school/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Commencement 2027: Congratulations, Graduates!</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#graduation-2027</link>
+      <guid isPermaLink="false">lrca-news-graduation-2027</guid>
+      <pubDate>Sat, 05 Jun 2027 13:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Forty-two seniors received their diplomas at Commencement on Saturday, June 5, at Grace Fellowship Church. Commencement speaker Pastor Michael Hayes challenged graduates to &quot;run with endurance.&quot; A recording of the ceremony is available in the parent portal.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-graduation-2027/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-graduation-2027/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Senior Awards Night Honors Class of 2027</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#senior-awards-night</link>
+      <guid isPermaLink="false">lrca-news-senior-awards-night</guid>
+      <pubDate>Tue, 01 Jun 2027 10:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Members of the Class of 2027 earned more than $2.4 million in college scholarship offers. Seniors were recognized for academics, service, athletics and the arts. Valedictorian Hannah Whitfield will attend the University of Washington to study bioengineering.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-senior-awards-night/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-senior-awards-night/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Five Falcons Qualify for State Track Meet</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#track-state-qualifiers</link>
+      <guid isPermaLink="false">lrca-news-track-state-qualifiers</guid>
+      <pubDate>Mon, 24 May 2027 09:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>Five athletes qualified for the state track and field championships at last weekend&#x27;s district meet. Senior Isaiah Bennett won the 400 meters, and the girls 4x200 relay set a new school record. The state meet is May 28-29 in Cheney.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-track-state-qualifiers/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-track-state-qualifiers/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Thank You, Teachers! Appreciation Week Recap</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#teacher-appreciation-week</link>
+      <guid isPermaLink="false">lrca-news-teacher-appreciation-week</guid>
+      <pubDate>Wed, 12 May 2027 10:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Families showered our faculty with notes, lunches and a coffee truck during Teacher Appreciation Week. Each class wrote a group letter of thanks that was presented at Friday chapel. We are grateful for the teachers who pour into our students every day.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-teacher-appreciation-week/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-teacher-appreciation-week/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Spring Musical &quot;Annie&quot; Opens May 6</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#spring-musical</link>
+      <guid isPermaLink="false">lrca-news-spring-musical</guid>
+      <pubDate>Mon, 26 Apr 2027 15:00:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>The middle school drama program presents &quot;Annie&quot; May 6-8 in the Fellowship Hall auditorium. Students have been rehearsing since February and building sets in shop class. Tickets go on sale April 26.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-spring-musical/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-spring-musical/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Spring Assessment Week Begins April 19</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#spring-testing-week</link>
+      <guid isPermaLink="false">lrca-news-spring-testing-week</guid>
+      <pubDate>Wed, 07 Apr 2027 09:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Students in grades 3-11 will complete spring MAP Growth assessments April 19-23. Please help students get good rest and arrive on time each morning. Results will be shared with families at the end of the year.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-spring-testing-week/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-spring-testing-week/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Spring Gala Celebrates Our School Family</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#auction-gala-announcement</link>
+      <guid isPermaLink="false">lrca-news-auction-gala-announcement</guid>
+      <pubDate>Wed, 10 Mar 2027 08:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>The PTO invites all families and friends to the Spring Gala on April 17 at the Pine Hollow Event Center. The evening includes dinner, student performances and a dessert dash supporting classroom technology. Tickets and table sponsorships are available through the PTO page.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-auction-gala-announcement/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-auction-gala-announcement/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Girls Basketball Advances to State Tournament</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#girls-basketball-district</link>
+      <guid isPermaLink="false">lrca-news-girls-basketball-district</guid>
+      <pubDate>Wed, 24 Feb 2027 16:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>The Lady Falcons earned a berth in the state tournament with a 48-44 district semifinal win over Northgate Christian. It is the program&#x27;s first state appearance since 2019. A fan bus will depart campus for the tournament on March 3.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-girls-basketball-district/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-girls-basketball-district/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Science Fair Winners Advance to Regional Competition</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#science-fair-winners</link>
+      <guid isPermaLink="false">lrca-news-science-fair-winners</guid>
+      <pubDate>Wed, 03 Feb 2027 09:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>Twelve students earned top honors at our annual Science and Engineering Fair, with projects ranging from water filtration to robotic arm design. Eighth grader Ethan Kowalski won Best in Show for his study of soil microbes. Winners will compete at the Inland Northwest Regional Science Fair in March.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-science-fair-winners/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-science-fair-winners/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Applications for New Families Now Open for 2027-28</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#new-family-applications</link>
+      <guid isPermaLink="false">lrca-news-new-family-applications</guid>
+      <pubDate>Wed, 20 Jan 2027 10:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>Applications for new students in preschool through grade 12 are now open for the 2027-28 school year. Join us for a Winter Open House on January 30 or schedule a private tour. Sibling and church-partner priority applies through March 1.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-new-family-applications/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-new-family-applications/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>School Closed Today Due to Winter Storm</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#snow-closure-january</link>
+      <guid isPermaLink="false">lrca-news-snow-closure-january</guid>
+      <pubDate>Mon, 11 Jan 2027 07:00:00 -0800</pubDate>
+      <category>Weather</category>
+      <description>Larkspur Ridge Christian Academy is closed today, Monday, January 11, due to heavy snow and hazardous road conditions. All after-school activities and athletic events are canceled. Teachers will post optional enrichment activities in the learning portal.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-snow-closure-january/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-snow-closure-january/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>A Christmas Message from Our Head of School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#winter-break-message</link>
+      <guid isPermaLink="false">lrca-news-winter-break-message</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>As we close the fall semester, Head of School Dr. Rebecca Lang shares a message of thanks and encouragement. Winter Break runs December 21 through January 1, and classes resume Monday, January 4. Merry Christmas from all of us at Larkspur Ridge.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-winter-break-message/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-winter-break-message/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>January Tuition Statements and Payment Plan Reminder</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#tuition-statement-reminder</link>
+      <guid isPermaLink="false">lrca-news-tuition-statement-reminder</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 -0800</pubDate>
+      <category>Tuition</category>
+      <description>January tuition statements will be posted to the family billing portal on December 15. Families on the 10-month plan should review autopay details before the holiday break. The business office will be closed December 21 through January 1.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-tuition-statement-reminder/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-tuition-statement-reminder/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Seventh Grader Wins Schoolwide Spelling Bee</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#spelling-bee-champion</link>
+      <guid isPermaLink="false">lrca-news-spelling-bee-champion</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>Seventh grader Nora Castillo won our schoolwide spelling bee after correctly spelling &quot;chiaroscuro&quot; in the 14th round. Runner-up was sixth grader Samuel Brooks. Nora will represent Larkspur Ridge at the regional bee in February.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-spelling-bee-champion/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-spelling-bee-champion/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Two-Hour Late Start Today Due to Snow</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#snow-delay-december-8</link>
+      <guid isPermaLink="false">lrca-news-snow-delay-december-8</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 -0800</pubDate>
+      <category>Weather</category>
+      <description>Due to overnight snowfall and icy roads, school will begin on a two-hour delay today, Tuesday, December 8. Doors open at 9:40 AM; morning before-care is canceled. Please drive carefully and allow extra time in the carpool lanes.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-snow-delay-december-8/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-snow-delay-december-8/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Christmas Concert Is Thursday, December 17</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#christmas-concert-preview</link>
+      <guid isPermaLink="false">lrca-news-christmas-concert-preview</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0800</pubDate>
+      <category>Arts</category>
+      <description>Our elementary, middle and high school choirs, band and orchestra will present &quot;Joy to the World&quot; at 6:30 PM on December 17 at Grace Fellowship Church. The concert is free and open to the public. Students should arrive by 5:45 PM in concert attire.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-christmas-concert-preview/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-christmas-concert-preview/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Basketball Tips Off with Double Win</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#basketball-season-opener</link>
+      <guid isPermaLink="false">lrca-news-basketball-season-opener</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>Both varsity basketball teams opened the season with home victories over Silver Lake Christian. The girls won 52-38 behind 19 points from junior Grace Okafor, and the boys followed with a 61-55 win. Come cheer on the Falcons at the Holiday Tournament December 17-19.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-basketball-season-opener/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-basketball-season-opener/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Financial Aid Applications for 2027-28 Now Open</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#financial-aid-applications</link>
+      <guid isPermaLink="false">lrca-news-financial-aid-applications</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 -0800</pubDate>
+      <category>Tuition</category>
+      <description>Families seeking tuition assistance for 2027-28 may now apply through our third-party aid provider. The priority deadline is February 1, and award notifications will be sent in mid-March. Contact the business office with any questions about the process.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-financial-aid-applications/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-financial-aid-applications/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Falcons Pack 412 Shoeboxes for Operation Christmas Child</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#operation-christmas-child</link>
+      <guid isPermaLink="false">lrca-news-operation-christmas-child</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>Our school family packed 412 gift-filled shoeboxes this season, beating last year&#x27;s total by nearly 100. Middle schoolers led the packing party, and the elementary grades wrote letters for each box. Thank you for your generosity.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-operation-christmas-child/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-operation-christmas-child/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Thanksgiving Chapel and Service Projects</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#thanksgiving-chapel</link>
+      <guid isPermaLink="false">lrca-news-thanksgiving-chapel</guid>
+      <pubDate>Fri, 20 Nov 2026 13:00:00 -0800</pubDate>
+      <category>Faith Life</category>
+      <description>Students closed the week before Thanksgiving with a family chapel and gratitude service. Each class assembled care boxes for Pine Hollow Rescue Mission, delivering more than 300 boxes. School is closed November 25-27 for Thanksgiving Break.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-thanksgiving-chapel/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-thanksgiving-chapel/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>2027-28 Re-Enrollment Opens December 1</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#reenrollment-opens</link>
+      <guid isPermaLink="false">lrca-news-reenrollment-opens</guid>
+      <pubDate>Mon, 16 Nov 2026 10:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>Re-enrollment for current families opens December 1 through the parent portal. Families who complete re-enrollment by January 15 keep priority placement and the early registration fee. Admissions for new families opens to the public on January 18.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-reenrollment-opens/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-reenrollment-opens/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Students Honor Veterans at Special Assembly</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#veterans-day-assembly</link>
+      <guid isPermaLink="false">lrca-news-veterans-day-assembly</guid>
+      <pubDate>Wed, 11 Nov 2026 08:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>Our school honored 32 veterans from our school family at a Veterans Day assembly featuring the elementary choir and the high school color guard. Third graders presented handwritten thank-you cards to each guest. The assembly was followed by a reception in the commons.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-veterans-day-assembly/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-veterans-day-assembly/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>&quot;The Secret Garden&quot; Wows Sold-Out Audiences</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#secret-garden-review</link>
+      <guid isPermaLink="false">lrca-news-secret-garden-review</guid>
+      <pubDate>Mon, 09 Nov 2026 15:30:00 -0800</pubDate>
+      <category>Arts</category>
+      <description>All three performances of &quot;The Secret Garden&quot; played to full houses last weekend. Senior Ava Thompson&#x27;s performance as Mary Lennox drew a standing ovation on closing night. A special thanks to our parent set-building crew and the Fine Arts Boosters.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-secret-garden-review/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-secret-garden-review/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>First Quarter Honor Roll Announced</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#first-quarter-honor-roll</link>
+      <guid isPermaLink="false">lrca-news-first-quarter-honor-roll</guid>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>Congratulations to the 168 students in grades 6-12 named to the first quarter honor roll. Of those, 74 students earned Principal&#x27;s List recognition with a GPA of 3.8 or higher. The full list is posted in the parent portal.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-first-quarter-honor-roll/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-first-quarter-honor-roll/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Harvest Festival Brings Families Together</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#harvest-festival-recap</link>
+      <guid isPermaLink="false">lrca-news-harvest-festival-recap</guid>
+      <pubDate>Fri, 30 Oct 2026 12:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Hundreds of families enjoyed hayrides, a chili cook-off and the elementary costume parade at Saturday&#x27;s Harvest Festival. The PTO raised more than $6,800 for new playground equipment. Thank you to the 85 volunteers who made the day possible.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-harvest-festival-recap/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-harvest-festival-recap/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Fifth Graders Explore Salmon Habitat on Field Trip</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#fifth-grade-salmon-field-trip</link>
+      <guid isPermaLink="false">lrca-news-fifth-grade-salmon-field-trip</guid>
+      <pubDate>Fri, 23 Oct 2026 08:30:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Fifth grade students spent the day at Big Bend Fish Hatchery learning about the salmon life cycle and watershed health. Students tested water quality and released fingerlings raised in their classroom tank. The trip ties into their science unit on ecosystems.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-fifth-grade-salmon-field-trip/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-fifth-grade-salmon-field-trip/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Boys Soccer Clinches League Championship</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#soccer-league-champions</link>
+      <guid isPermaLink="false">lrca-news-soccer-league-champions</guid>
+      <pubDate>Tue, 20 Oct 2026 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>The Falcons boys soccer team clinched the Northwest Christian League title with a 2-1 overtime win at Ridgeview Academy. Junior forward Mateo Alvarez scored the winning goal in the 94th minute. The team will host a first-round district playoff game next Wednesday.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-soccer-league-champions/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-soccer-league-champions/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Admissions Open House Set for November 14</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#open-house-november</link>
+      <guid isPermaLink="false">lrca-news-open-house-november</guid>
+      <pubDate>Fri, 16 Oct 2026 10:00:00 -0700</pubDate>
+      <category>Admissions</category>
+      <description>Prospective families are invited to our Fall Open House on Saturday, November 14, from 10:00 AM to noon. Guests will tour classrooms, meet teachers and hear from current students and parents. Please share this invitation with friends and neighbors who are exploring Christian education.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-open-house-november/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-open-house-november/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Fall Play: Tickets on Sale for &quot;The Secret Garden&quot;</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#fall-play-announcement</link>
+      <guid isPermaLink="false">lrca-news-fall-play-announcement</guid>
+      <pubDate>Mon, 12 Oct 2026 18:00:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>The Larkspur Ridge Theatre Company presents &quot;The Secret Garden&quot; November 6-8 in the Fellowship Hall auditorium. More than 40 students in grades 6-12 are part of the cast and crew. Reserved seating tickets are available online for $10 adults and $6 students.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-fall-play-announcement/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-fall-play-announcement/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Parent-Teacher Conference Sign-Ups Now Open</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#parent-teacher-conferences</link>
+      <guid isPermaLink="false">lrca-news-parent-teacher-conferences</guid>
+      <pubDate>Wed, 07 Oct 2026 14:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Fall conferences will be held October 21-22, with early release at 12:30 PM both days. Families can reserve 15-minute slots through the parent portal beginning today. Middle and high school families may request a joint meeting with multiple teachers.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-parent-teacher-conferences/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-parent-teacher-conferences/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Falcons Fill the Pantry: Fall Food Drive Underway</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#fall-food-drive</link>
+      <guid isPermaLink="false">lrca-news-fall-food-drive</guid>
+      <pubDate>Fri, 02 Oct 2026 09:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Our student council has launched the fall food drive benefiting the Pine Hollow Community Food Bank. Each grade has a goal, and the winning class earns a dress-down day. Nonperishable items can be dropped in the bins at each entrance through October 16.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-fall-food-drive/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-fall-food-drive/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Cross Country Places Second at Mill Creek Invitational</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#cross-country-invitational</link>
+      <guid isPermaLink="false">lrca-news-cross-country-invitational</guid>
+      <pubDate>Tue, 29 Sep 2026 17:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>The Falcons cross country team took second place out of 14 schools at the Mill Creek Invitational on Saturday. Sophomore Lucas Grant finished fourth overall with a personal best of 16:52 for 5K. The girls team placed five runners in the top 30.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-cross-country-invitational/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-cross-country-invitational/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Three Seniors Named National Merit Commended Students</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#national-merit-commended</link>
+      <guid isPermaLink="false">lrca-news-national-merit-commended</guid>
+      <pubDate>Fri, 25 Sep 2026 10:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Seniors Caleb Nguyen, Hannah Whitfield and Josiah Ruiz have been named Commended Students in the 2027 National Merit Scholarship Program. They placed among the top 50,000 of more than 1.3 million students who took the PSAT/NMSQT. Congratulations to these students and their teachers.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-national-merit-commended/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-national-merit-commended/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Fall Picture Day Is Next Thursday</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#picture-day-reminder</link>
+      <guid isPermaLink="false">lrca-news-picture-day-reminder</guid>
+      <pubDate>Fri, 18 Sep 2026 09:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Individual student portraits will be taken on Thursday, September 24, by Lumen School Photography. Students should wear their full dress uniform. Order forms and the online ordering code were sent home in Friday folders.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-picture-day-reminder/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-picture-day-reminder/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Varsity Volleyball Sweeps Cedar Valley in Home Opener</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#volleyball-sweeps-cedar-valley</link>
+      <guid isPermaLink="false">lrca-news-volleyball-sweeps-cedar-valley</guid>
+      <pubDate>Tue, 15 Sep 2026 16:30:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>The Lady Falcons opened the home season with a 3-0 win over the Cedar Valley Christian Hawks (25-18, 25-21, 25-16). Senior outside hitter Maya Brennan led with 14 kills, and junior setter Ellie Park added 28 assists. The team hosts Pine Hollow Prep next Thursday.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-volleyball-sweeps-cedar-valley/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-volleyball-sweeps-cedar-valley/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Fall Spiritual Emphasis Week Begins September 14</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#fall-spiritual-emphasis-week</link>
+      <guid isPermaLink="false">lrca-news-fall-spiritual-emphasis-week</guid>
+      <pubDate>Wed, 09 Sep 2026 08:00:00 -0700</pubDate>
+      <category>Faith Life</category>
+      <description>Our fall Spiritual Emphasis Week will feature guest speaker Pastor Daniel Ortega in daily chapel services. The theme this year is &quot;Rooted and Built Up,&quot; drawn from Colossians 2:7. Parents are welcome to join any morning chapel in the gym at 8:15 AM.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-fall-spiritual-emphasis-week/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-fall-spiritual-emphasis-week/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Back-to-School Night Draws Record Crowd</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#back-to-school-night-recap</link>
+      <guid isPermaLink="false">lrca-news-back-to-school-night-recap</guid>
+      <pubDate>Wed, 02 Sep 2026 12:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>More than 420 parents and guardians attended Back-to-School Night to meet teachers and review classroom expectations. Slide decks from each grade level are now posted in the parent portal. Families who could not attend can schedule a short check-in with their child&#x27;s teacher.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-back-to-school-night-recap/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-back-to-school-night-recap/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>First Week Recap: A Joyful Start to the Year</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#first-week-recap</link>
+      <guid isPermaLink="false">lrca-news-first-week-recap</guid>
+      <pubDate>Fri, 28 Aug 2026 15:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Students filled the halls with energy during the first three days of school. Highlights included the senior sunrise breakfast, the kindergarten teddy bear parade and a schoolwide service kickoff. Thank you to every family who helped make carpool run smoothly.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-first-week-recap/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-first-week-recap/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Welcome Back, Falcons! First Day of School Is Wednesday</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#back-to-school-2026</link>
+      <guid isPermaLink="false">lrca-news-back-to-school-2026</guid>
+      <pubDate>Mon, 24 Aug 2026 07:30:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Classes begin Wednesday, August 26, with doors opening at 7:40 AM and a full-school welcome assembly at 8:15. Carpool lanes will follow the updated map sent home last week. Kindergarten families are invited to a coffee and tissues reception in the commons after drop-off.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-back-to-school-2026/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-back-to-school-2026/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Welcome to Our New Faculty and Staff</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#welcome-new-faculty</link>
+      <guid isPermaLink="false">lrca-news-welcome-new-faculty</guid>
+      <pubDate>Mon, 17 Aug 2026 08:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>Larkspur Ridge welcomes six new faculty members this fall, including a new high school chemistry teacher, a middle school Bible teacher and a full-time learning support coordinator. Each brings years of classroom experience and a heart for students. Stop by Back-to-School Night to meet them in person.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-welcome-new-faculty/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-welcome-new-faculty/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Uniform Swap and Book Pickup Set for August 20</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#uniform-swap-and-book-pickup</link>
+      <guid isPermaLink="false">lrca-news-uniform-swap-and-book-pickup</guid>
+      <pubDate>Mon, 10 Aug 2026 10:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>The PTO will host its annual gently-used uniform swap in the gym from 3:00 to 6:00 PM on August 20. Families can pick up textbook bundles and classroom supply kits at the same time. Volunteers are still needed for setup and checkout tables.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-uniform-swap-and-book-pickup/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-uniform-swap-and-book-pickup/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+    <item>
+      <title>Final Spots Open for Fall 2026 Enrollment</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/news.html#fall-enrollment-final-spots</link>
+      <guid isPermaLink="false">lrca-news-fall-enrollment-final-spots</guid>
+      <pubDate>Mon, 03 Aug 2026 09:00:00 -0700</pubDate>
+      <category>Admissions</category>
+      <description>A limited number of seats remain in grades 2, 5 and 7 for the 2026-27 school year. Families can schedule a campus tour and shadow day through the admissions office. Applications received by August 14 will be reviewed before the first day of school.</description>
+      <enclosure url="https://picsum.photos/seed/lrca-fall-enrollment-final-spots/800/450.jpg" length="0" type="image/jpeg"/>
+      <media:content url="https://picsum.photos/seed/lrca-fall-enrollment-final-spots/800/450.jpg" medium="image" type="image/jpeg" width="800" height="450"/>
+    </item>
+  </channel>
+</rss>

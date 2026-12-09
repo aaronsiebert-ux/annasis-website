@@ -1,0 +1,1500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Larkspur Ridge Christian Academy Upcoming Events</title>
+    <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html</link>
+    <description>Upcoming school, arts, community and athletics events at Larkspur Ridge Christian Academy, a fictional school (AnnaSIS demo data). pubDate is the event start.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 09 Dec 2026 20:39:15 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/events.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Weekly Chapel</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0141-20260902@demo-feeds.annasis</guid>
+      <pubDate>Wed, 02 Sep 2026 08:15:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Every Wednesday during the school year. When: Wednesday, September 2, 2026, 8:15 AM - 9:00 AM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. All-school chapel every Wednesday morning. Parents are welcome.</description>
+    </item>
+    <item>
+      <title>PTO Meeting</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0143-20260903@demo-feeds.annasis</guid>
+      <pubDate>Thu, 03 Sep 2026 09:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>First Thursday of each month. When: Thursday, September 3, 2026, 9:00 AM - 10:00 AM PT. Where: Commons, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Monthly PTO meeting, first Thursday. Childcare provided.</description>
+    </item>
+    <item>
+      <title>Moms in Prayer</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0145-20260904@demo-feeds.annasis</guid>
+      <pubDate>Fri, 04 Sep 2026 08:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Every Friday during the school year. When: Friday, September 4, 2026, 8:00 AM - 9:00 AM PT. Where: Prayer Room, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly prayer gathering for moms and grandmothers.</description>
+    </item>
+    <item>
+      <title>School Board Meeting</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0142-20260908@demo-feeds.annasis</guid>
+      <pubDate>Tue, 08 Sep 2026 18:30:00 -0700</pubDate>
+      <category>Community</category>
+      <description>Second Tuesday of each month. When: Tuesday, September 8, 2026, 6:30 PM - 8:00 PM PT. Where: Board Room, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Monthly board meeting, second Tuesday. Open session begins at 6:30 PM.</description>
+    </item>
+    <item>
+      <title>Athletic Booster Club Meeting</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0144-20260914@demo-feeds.annasis</guid>
+      <pubDate>Mon, 14 Sep 2026 18:30:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>Second Monday of each month. When: Monday, September 14, 2026, 6:30 PM - 7:30 PM PT. Where: Commons, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Monthly booster meeting, second Monday.</description>
+    </item>
+    <item>
+      <title>Schoolwide Spelling Bee</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0062-20261209@demo-feeds.annasis</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Wednesday, December 9, 2026, 9:00 AM - 11:00 AM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Schoolwide Spelling Bee.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: @ Northgate Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0188-20261211@demo-feeds.annasis</guid>
+      <pubDate>Fri, 11 Dec 2026 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, December 11, 2026, 5:30 PM - 7:30 PM PT. Where: Northgate Christian School (fictional), Northgate, WA. Larkspur Ridge Falcons varsity girls basketball away game against Northgate Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: @ Ridgeview Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0205-20261211@demo-feeds.annasis</guid>
+      <pubDate>Fri, 11 Dec 2026 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, December 11, 2026, 7:15 PM - 9:15 PM PT. Where: Ridgeview Academy (fictional), Ridgeview, WA. Larkspur Ridge Falcons varsity boys basketball away game against Ridgeview Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>JV JV Basketball: @ St. Brendan&#x27;s Prep (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0220-20261212@demo-feeds.annasis</guid>
+      <pubDate>Sat, 12 Dec 2026 11:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, December 12, 2026, 11:00 AM - 1:00 PM PT. Where: St. Brendan&#x27;s Prep (fictional), Liberty Falls, WA. Larkspur Ridge Falcons jv jv basketball away game against St. Brendan&#x27;s Prep. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Tuition Statements Posted</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0107-20261215@demo-feeds.annasis</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Tuesday, December 15, 2026 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. January tuition statements available in the family billing portal.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: vs Cedar Valley Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0189-20261215@demo-feeds.annasis</guid>
+      <pubDate>Tue, 15 Dec 2026 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, December 15, 2026, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball home game against Cedar Valley Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: vs St. Brendan&#x27;s Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0206-20261215@demo-feeds.annasis</guid>
+      <pubDate>Tue, 15 Dec 2026 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, December 15, 2026, 7:15 PM - 9:15 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity boys basketball home game against St. Brendan&#x27;s Prep.</description>
+    </item>
+    <item>
+      <title>Elementary Christmas Program Dress Rehearsal</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0050-20261216@demo-feeds.annasis</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 -0800</pubDate>
+      <category>Arts</category>
+      <description>When: Wednesday, December 16, 2026, 1:00 PM - 2:30 PM PT. Where: Grace Fellowship Church (fictional), 220 Meadow Ln, Pine Hollow, WA. Elementary Christmas Program Dress Rehearsal.</description>
+    </item>
+    <item>
+      <title>Holiday Basketball Tournament</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0137-20261217@demo-feeds.annasis</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Thu, Dec 17, 2026 - Sat, Dec 19, 2026 (all day). Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Holiday Basketball Tournament.</description>
+    </item>
+    <item>
+      <title>Christmas Concert: Joy to the World</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0049-20261217@demo-feeds.annasis</guid>
+      <pubDate>Thu, 17 Dec 2026 18:30:00 -0800</pubDate>
+      <category>Arts</category>
+      <description>When: Thursday, December 17, 2026, 6:30 PM - 8:00 PM PT. Where: Grace Fellowship Church (fictional), 220 Meadow Ln, Pine Hollow, WA. Elementary, middle and high school choirs, band and orchestra. Free and open to the public.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: @ Ridgeview Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0190-20261218@demo-feeds.annasis</guid>
+      <pubDate>Fri, 18 Dec 2026 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, December 18, 2026, 5:30 PM - 7:30 PM PT. Where: Ridgeview Academy (fictional), Ridgeview, WA. Larkspur Ridge Falcons varsity girls basketball away game against Ridgeview Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: @ Mount Carmel Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0207-20261218@demo-feeds.annasis</guid>
+      <pubDate>Fri, 18 Dec 2026 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, December 18, 2026, 7:15 PM - 9:15 PM PT. Where: Mount Carmel Academy (fictional), Coeur d&#x27;Alene area, ID. Larkspur Ridge Falcons varsity boys basketball away game against Mount Carmel Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>JV JV Basketball: vs Silver Lake Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0221-20261219@demo-feeds.annasis</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, December 19, 2026, 11:00 AM - 1:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons jv jv basketball home game against Silver Lake Christian.</description>
+    </item>
+    <item>
+      <title>Christmas / Winter Break - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0007-20261221@demo-feeds.annasis</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 -0800</pubDate>
+      <category>Holiday</category>
+      <description>When: Mon, Dec 21, 2026 - Fri, Jan 1, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Christmas / Winter Break - No School.</description>
+    </item>
+    <item>
+      <title>JV JV Basketball: @ Eagle Crest Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0222-20270102@demo-feeds.annasis</guid>
+      <pubDate>Sat, 02 Jan 2027 11:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, January 2, 2027, 11:00 AM - 1:00 PM PT. Where: Eagle Crest Academy (fictional), Eagle Crest, ID. Larkspur Ridge Falcons jv jv basketball away game against Eagle Crest Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Classes Resume</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0008-20270104@demo-feeds.annasis</guid>
+      <pubDate>Mon, 04 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Monday, January 4, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Classes Resume.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: vs Silver Lake Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0191-20270105@demo-feeds.annasis</guid>
+      <pubDate>Tue, 05 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 5, 2027, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball home game against Silver Lake Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: vs Eagle Crest Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0208-20270105@demo-feeds.annasis</guid>
+      <pubDate>Tue, 05 Jan 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 5, 2027, 7:15 PM - 9:15 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity boys basketball home game against Eagle Crest Academy.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: @ Harvest Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0192-20270108@demo-feeds.annasis</guid>
+      <pubDate>Fri, 08 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, January 8, 2027, 5:30 PM - 7:30 PM PT. Where: Harvest Christian Academy (fictional), Harvest, WA. Larkspur Ridge Falcons varsity girls basketball away game against Harvest Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: @ Silver Lake Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0209-20270108@demo-feeds.annasis</guid>
+      <pubDate>Fri, 08 Jan 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, January 8, 2027, 7:15 PM - 9:15 PM PT. Where: Silver Lake Christian (fictional), Silver Lake, WA. Larkspur Ridge Falcons varsity boys basketball away game against Silver Lake Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>JV JV Basketball: vs Harvest Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0223-20270109@demo-feeds.annasis</guid>
+      <pubDate>Sat, 09 Jan 2027 11:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, January 9, 2027, 11:00 AM - 1:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons jv jv basketball home game against Harvest Christian.</description>
+    </item>
+    <item>
+      <title>Winter MAP Growth Testing (Grades 3-11)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0071-20270111@demo-feeds.annasis</guid>
+      <pubDate>Mon, 11 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Mon, Jan 11, 2027 - Fri, Jan 15, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Winter MAP Growth Testing (Grades 3-11).</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: vs Mount Carmel Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0193-20270112@demo-feeds.annasis</guid>
+      <pubDate>Tue, 12 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 12, 2027, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball home game against Mount Carmel Academy.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: vs Pine Hollow Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0210-20270112@demo-feeds.annasis</guid>
+      <pubDate>Tue, 12 Jan 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 12, 2027, 7:15 PM - 9:15 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity boys basketball home game against Pine Hollow Prep.</description>
+    </item>
+    <item>
+      <title>Re-Enrollment Priority Deadline</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0097-20270115@demo-feeds.annasis</guid>
+      <pubDate>Fri, 15 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Friday, January 15, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Re-Enrollment Priority Deadline.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: @ Pine Hollow Prep (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0194-20270115@demo-feeds.annasis</guid>
+      <pubDate>Fri, 15 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, January 15, 2027, 5:30 PM - 7:30 PM PT. Where: Pine Hollow Prep (fictional), Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball away game against Pine Hollow Prep. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: @ Timberline Classical (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0211-20270115@demo-feeds.annasis</guid>
+      <pubDate>Fri, 15 Jan 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, January 15, 2027, 7:15 PM - 9:15 PM PT. Where: Timberline Classical School (fictional), Timberline, WA. Larkspur Ridge Falcons varsity boys basketball away game against Timberline Classical. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>JV JV Basketball: @ Ridgeview Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0224-20270116@demo-feeds.annasis</guid>
+      <pubDate>Sat, 16 Jan 2027 11:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, January 16, 2027, 11:00 AM - 1:00 PM PT. Where: Ridgeview Academy (fictional), Ridgeview, WA. Larkspur Ridge Falcons jv jv basketball away game against Ridgeview Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Martin Luther King Jr. Day - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0009-20270118@demo-feeds.annasis</guid>
+      <pubDate>Mon, 18 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Holiday</category>
+      <description>When: Monday, January 18, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Martin Luther King Jr. Day - No School.</description>
+    </item>
+    <item>
+      <title>New Family Applications Open</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0098-20270118@demo-feeds.annasis</guid>
+      <pubDate>Mon, 18 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Monday, January 18, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. New Family Applications Open.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: vs Eagle Crest Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0195-20270119@demo-feeds.annasis</guid>
+      <pubDate>Tue, 19 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 19, 2027, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball home game against Eagle Crest Academy.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: vs Harvest Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0212-20270119@demo-feeds.annasis</guid>
+      <pubDate>Tue, 19 Jan 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 19, 2027, 7:15 PM - 9:15 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity boys basketball home game against Harvest Christian.</description>
+    </item>
+    <item>
+      <title>Early Release - 12:30 PM Dismissal</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0028-20270122@demo-feeds.annasis</guid>
+      <pubDate>Fri, 22 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Friday, January 22, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Students dismissed at 12:30 PM for faculty collaboration.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: @ Timberline Classical (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0196-20270122@demo-feeds.annasis</guid>
+      <pubDate>Fri, 22 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, January 22, 2027, 5:30 PM - 7:30 PM PT. Where: Timberline Classical School (fictional), Timberline, WA. Larkspur Ridge Falcons varsity girls basketball away game against Timberline Classical. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: @ Cedar Valley Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0213-20270122@demo-feeds.annasis</guid>
+      <pubDate>Fri, 22 Jan 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, January 22, 2027, 7:15 PM - 9:15 PM PT. Where: Cedar Valley Christian School (fictional), Cedar Valley, WA. Larkspur Ridge Falcons varsity boys basketball away game against Cedar Valley Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>JV JV Basketball: vs Timberline Classical (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0225-20270123@demo-feeds.annasis</guid>
+      <pubDate>Sat, 23 Jan 2027 11:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, January 23, 2027, 11:00 AM - 1:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons jv jv basketball home game against Timberline Classical.</description>
+    </item>
+    <item>
+      <title>High School Final Exams</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0074-20270125@demo-feeds.annasis</guid>
+      <pubDate>Mon, 25 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Mon, Jan 25, 2027 - Wed, Jan 27, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. High School Final Exams.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: vs St. Brendan&#x27;s Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0197-20270126@demo-feeds.annasis</guid>
+      <pubDate>Tue, 26 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 26, 2027, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball home game against St. Brendan&#x27;s Prep.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: vs Northgate Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0214-20270126@demo-feeds.annasis</guid>
+      <pubDate>Tue, 26 Jan 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, January 26, 2027, 7:15 PM - 9:15 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity boys basketball home game against Northgate Christian.</description>
+    </item>
+    <item>
+      <title>Science &amp; Engineering Fair Setup</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0064-20270127@demo-feeds.annasis</guid>
+      <pubDate>Wed, 27 Jan 2027 15:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Wednesday, January 27, 2027, 3:00 PM - 6:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Science &amp; Engineering Fair Setup.</description>
+    </item>
+    <item>
+      <title>End of First Semester</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0020-20270128@demo-feeds.annasis</guid>
+      <pubDate>Thu, 28 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, January 28, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. End of First Semester.</description>
+    </item>
+    <item>
+      <title>Science &amp; Engineering Fair</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0065-20270128@demo-feeds.annasis</guid>
+      <pubDate>Thu, 28 Jan 2027 17:30:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, January 28, 2027, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Open to families. Judging during the school day; public viewing in the evening.</description>
+    </item>
+    <item>
+      <title>Teacher In-Service - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0010-20270129@demo-feeds.annasis</guid>
+      <pubDate>Fri, 29 Jan 2027 00:00:00 -0800</pubDate>
+      <category>Holiday</category>
+      <description>When: Friday, January 29, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. End of semester grading day. No school for students.</description>
+    </item>
+    <item>
+      <title>Winter Open House</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0099-20270130@demo-feeds.annasis</guid>
+      <pubDate>Sat, 30 Jan 2027 10:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Saturday, January 30, 2027, 10:00 AM - 12:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Winter Open House.</description>
+    </item>
+    <item>
+      <title>JV JV Basketball: @ Northgate Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0226-20270130@demo-feeds.annasis</guid>
+      <pubDate>Sat, 30 Jan 2027 11:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, January 30, 2027, 11:00 AM - 1:00 PM PT. Where: Northgate Christian School (fictional), Northgate, WA. Larkspur Ridge Falcons jv jv basketball away game against Northgate Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Financial Aid Priority Deadline</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0101-20270201@demo-feeds.annasis</guid>
+      <pubDate>Mon, 01 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Monday, February 1, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Financial Aid Priority Deadline.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: @ Northgate Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0198-20270202@demo-feeds.annasis</guid>
+      <pubDate>Tue, 02 Feb 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, February 2, 2027, 5:30 PM - 7:30 PM PT. Where: Northgate Christian School (fictional), Northgate, WA. Larkspur Ridge Falcons varsity girls basketball away game against Northgate Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: @ Ridgeview Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0215-20270202@demo-feeds.annasis</guid>
+      <pubDate>Tue, 02 Feb 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, February 2, 2027, 7:15 PM - 9:15 PM PT. Where: Ridgeview Academy (fictional), Ridgeview, WA. Larkspur Ridge Falcons varsity boys basketball away game against Ridgeview Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Report Cards Available</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0023-20270205@demo-feeds.annasis</guid>
+      <pubDate>Fri, 05 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Friday, February 5, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Report Cards Available.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: vs Cedar Valley Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0199-20270205@demo-feeds.annasis</guid>
+      <pubDate>Fri, 05 Feb 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, February 5, 2027, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball home game against Cedar Valley Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: vs St. Brendan&#x27;s Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0216-20270205@demo-feeds.annasis</guid>
+      <pubDate>Fri, 05 Feb 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, February 5, 2027, 7:15 PM - 9:15 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity boys basketball home game against St. Brendan&#x27;s Prep.</description>
+    </item>
+    <item>
+      <title>Daddy-Daughter Dance</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0115-20270206@demo-feeds.annasis</guid>
+      <pubDate>Sat, 06 Feb 2027 18:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>When: Saturday, February 6, 2027, 6:00 PM - 8:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Daddy-Daughter Dance.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: @ Ridgeview Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0200-20270209@demo-feeds.annasis</guid>
+      <pubDate>Tue, 09 Feb 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, February 9, 2027, 5:30 PM - 7:30 PM PT. Where: Ridgeview Academy (fictional), Ridgeview, WA. Larkspur Ridge Falcons varsity girls basketball away game against Ridgeview Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Preschool &amp; Kindergarten Info Night</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0100-20270209@demo-feeds.annasis</guid>
+      <pubDate>Tue, 09 Feb 2027 18:30:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Tuesday, February 9, 2027, 6:30 PM - 7:30 PM PT. Where: Commons, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Preschool &amp; Kindergarten Info Night.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: @ Mount Carmel Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0217-20270209@demo-feeds.annasis</guid>
+      <pubDate>Tue, 09 Feb 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, February 9, 2027, 7:15 PM - 9:15 PM PT. Where: Mount Carmel Academy (fictional), Coeur d&#x27;Alene area, ID. Larkspur Ridge Falcons varsity boys basketball away game against Mount Carmel Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Kindergarten Field Trip: Fire Station Visit</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0088-20270211@demo-feeds.annasis</guid>
+      <pubDate>Thu, 11 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, February 11, 2027 (all day). Where: Pine Hollow Fire Station 3 (fictional). Permission slip and sack lunch required. Chaperone sign-ups in the parent portal.</description>
+    </item>
+    <item>
+      <title>Varsity Girls Basketball: vs Silver Lake Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0201-20270212@demo-feeds.annasis</guid>
+      <pubDate>Fri, 12 Feb 2027 17:30:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, February 12, 2027, 5:30 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity girls basketball home game against Silver Lake Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Boys Basketball: vs Eagle Crest Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0218-20270212@demo-feeds.annasis</guid>
+      <pubDate>Fri, 12 Feb 2027 19:15:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, February 12, 2027, 7:15 PM - 9:15 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity boys basketball home game against Eagle Crest Academy.</description>
+    </item>
+    <item>
+      <title>Regional Spelling Bee</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0063-20270213@demo-feeds.annasis</guid>
+      <pubDate>Sat, 13 Feb 2027 09:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Saturday, February 13, 2027, 9:00 AM - 1:00 PM PT. Where: Inland Northwest Regional Bee (fictional venue), Spokane, WA. Regional Spelling Bee.</description>
+    </item>
+    <item>
+      <title>Presidents Day - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0011-20270215@demo-feeds.annasis</guid>
+      <pubDate>Mon, 15 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Holiday</category>
+      <description>When: Monday, February 15, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Presidents Day - No School.</description>
+    </item>
+    <item>
+      <title>Mid-Winter Break - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0012-20270216@demo-feeds.annasis</guid>
+      <pubDate>Tue, 16 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Holiday</category>
+      <description>When: Tuesday, February 16, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Mid-Winter Break - No School.</description>
+    </item>
+    <item>
+      <title>Math Olympiad (Grades 4-8)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0068-20270218@demo-feeds.annasis</guid>
+      <pubDate>Thu, 18 Feb 2027 15:15:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, February 18, 2027, 3:15 PM - 4:30 PM PT. Where: Library, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Math Olympiad (Grades 4-8).</description>
+    </item>
+    <item>
+      <title>District Basketball Tournament</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0138-20270219@demo-feeds.annasis</guid>
+      <pubDate>Fri, 19 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Fri, Feb 19, 2027 - Sat, Feb 27, 2027 (all day). Where: Various sites. District Basketball Tournament.</description>
+    </item>
+    <item>
+      <title>Solo &amp; Ensemble Festival</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0061-20270220@demo-feeds.annasis</guid>
+      <pubDate>Sat, 20 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Arts</category>
+      <description>When: Saturday, February 20, 2027 (all day). Where: Northgate Christian School (fictional), Spokane Valley, WA. Solo &amp; Ensemble Festival.</description>
+    </item>
+    <item>
+      <title>Spring Spiritual Emphasis Week</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0042-20270222@demo-feeds.annasis</guid>
+      <pubDate>Mon, 22 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Feb 22, 2027 - Fri, Feb 26, 2027 (all day). Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring Spiritual Emphasis Week.</description>
+    </item>
+    <item>
+      <title>Shadow Days for Prospective Students</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0105-20270223@demo-feeds.annasis</guid>
+      <pubDate>Tue, 23 Feb 2027 00:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Tue, Feb 23, 2027 - Thu, Feb 25, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Shadow Days for Prospective Students.</description>
+    </item>
+    <item>
+      <title>Book Fair</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0114-20270301@demo-feeds.annasis</guid>
+      <pubDate>Mon, 01 Mar 2027 00:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Mar 1, 2027 - Fri, Mar 5, 2027 (all day). Where: Library, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Book Fair.</description>
+    </item>
+    <item>
+      <title>State Basketball Tournament</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0139-20270303@demo-feeds.annasis</guid>
+      <pubDate>Wed, 03 Mar 2027 00:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Wed, Mar 3, 2027 - Sat, Mar 6, 2027 (all day). Where: Spokane Arena area (fictional venue). State Basketball Tournament.</description>
+    </item>
+    <item>
+      <title>SAT School Day (Grade 11)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0076-20270303@demo-feeds.annasis</guid>
+      <pubDate>Wed, 03 Mar 2027 08:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Wednesday, March 3, 2027, 8:00 AM - 12:30 PM PT. Where: Library, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. SAT School Day (Grade 11).</description>
+    </item>
+    <item>
+      <title>Spring Picture Day &amp; Class Photos</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0039-20270304@demo-feeds.annasis</guid>
+      <pubDate>Thu, 04 Mar 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, March 4, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring Picture Day &amp; Class Photos.</description>
+    </item>
+    <item>
+      <title>Kindergarten Readiness Screening</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0102-20270306@demo-feeds.annasis</guid>
+      <pubDate>Sat, 06 Mar 2027 00:00:00 -0800</pubDate>
+      <category>Admissions</category>
+      <description>When: Saturday, March 6, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Kindergarten Readiness Screening.</description>
+    </item>
+    <item>
+      <title>Piano Recital</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0060-20270307@demo-feeds.annasis</guid>
+      <pubDate>Sun, 07 Mar 2027 15:00:00 -0800</pubDate>
+      <category>Arts</category>
+      <description>When: Sunday, March 7, 2027, 3:00 PM - 4:30 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Piano Recital.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Cedar Valley Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0227-20270309@demo-feeds.annasis</guid>
+      <pubDate>Tue, 09 Mar 2027 16:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, March 9, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Cedar Valley Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: vs Timberline Classical (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0245-20270309@demo-feeds.annasis</guid>
+      <pubDate>Tue, 09 Mar 2027 16:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, March 9, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Softball Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity softball home game against Timberline Classical.</description>
+    </item>
+    <item>
+      <title>Parent-Teacher Conferences (12:30 PM Release)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0032-20270310@demo-feeds.annasis</guid>
+      <pubDate>Wed, 10 Mar 2027 00:00:00 -0800</pubDate>
+      <category>Community</category>
+      <description>When: Wed, Mar 10, 2027 - Thu, Mar 11, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring conferences. Early release at 12:30 PM both days.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Northgate Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0228-20270311@demo-feeds.annasis</guid>
+      <pubDate>Thu, 11 Mar 2027 16:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, March 11, 2027, 4:00 PM - 6:00 PM PT. Where: Northgate Christian School (fictional), Northgate, WA. Larkspur Ridge Falcons varsity baseball away game against Northgate Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: @ Cedar Valley Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0246-20270311@demo-feeds.annasis</guid>
+      <pubDate>Thu, 11 Mar 2027 16:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, March 11, 2027, 4:00 PM - 6:00 PM PT. Where: Cedar Valley Christian School (fictional), Cedar Valley, WA. Larkspur Ridge Falcons varsity softball away game against Cedar Valley Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Regional Science Fair</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0066-20270313@demo-feeds.annasis</guid>
+      <pubDate>Sat, 13 Mar 2027 00:00:00 -0800</pubDate>
+      <category>Academic</category>
+      <description>When: Saturday, March 13, 2027 (all day). Where: Inland Northwest Regional Science Fair (fictional), Spokane, WA. Regional Science Fair.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: Falcon Opener</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0267-20270313@demo-feeds.annasis</guid>
+      <pubDate>Sat, 13 Mar 2027 10:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, March 13, 2027, 10:00 AM - 3:00 PM PT. Where: LRCA Track, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Track and field meet: Falcon Opener.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Eagle Crest Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0229-20270313@demo-feeds.annasis</guid>
+      <pubDate>Sat, 13 Mar 2027 16:00:00 -0800</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, March 13, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Eagle Crest Academy.</description>
+    </item>
+    <item>
+      <title>Admissions Decisions Released</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0103-20270315@demo-feeds.annasis</guid>
+      <pubDate>Mon, 15 Mar 2027 00:00:00 -0700</pubDate>
+      <category>Admissions</category>
+      <description>When: Monday, March 15, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Admissions Decisions Released.</description>
+    </item>
+    <item>
+      <title>Varsity Golf: vs Silver Lake Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0259-20270315@demo-feeds.annasis</guid>
+      <pubDate>Mon, 15 Mar 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, March 15, 2027, 1:00 PM - 5:00 PM PT. Where: Pine Hollow Golf Club (fictional). Larkspur Ridge Falcons varsity golf home game against Silver Lake Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Timberline Classical (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0230-20270316@demo-feeds.annasis</guid>
+      <pubDate>Tue, 16 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, March 16, 2027, 4:00 PM - 6:00 PM PT. Where: Timberline Classical School (fictional), Timberline, WA. Larkspur Ridge Falcons varsity baseball away game against Timberline Classical. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: vs Silver Lake Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0247-20270316@demo-feeds.annasis</guid>
+      <pubDate>Tue, 16 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, March 16, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Softball Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity softball home game against Silver Lake Christian.</description>
+    </item>
+    <item>
+      <title>Winter Sports Awards Night</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0135-20270316@demo-feeds.annasis</guid>
+      <pubDate>Tue, 16 Mar 2027 18:30:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, March 16, 2027, 6:30 PM - 8:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Winter Sports Awards Night.</description>
+    </item>
+    <item>
+      <title>3rd Grade Field Trip: Science Center</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0089-20270318@demo-feeds.annasis</guid>
+      <pubDate>Thu, 18 Mar 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, March 18, 2027 (all day). Where: Mobius Discovery Center (fictional), Spokane, WA. Permission slip and sack lunch required. Chaperone sign-ups in the parent portal.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Harvest Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0231-20270318@demo-feeds.annasis</guid>
+      <pubDate>Thu, 18 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, March 18, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Harvest Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: @ Harvest Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0248-20270318@demo-feeds.annasis</guid>
+      <pubDate>Thu, 18 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, March 18, 2027, 4:00 PM - 6:00 PM PT. Where: Harvest Christian Academy (fictional), Harvest, WA. Larkspur Ridge Falcons varsity softball away game against Harvest Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Early Release - 12:30 PM Dismissal</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0029-20270319@demo-feeds.annasis</guid>
+      <pubDate>Fri, 19 Mar 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Friday, March 19, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Students dismissed at 12:30 PM for faculty collaboration.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: Timberline Relays</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0268-20270320@demo-feeds.annasis</guid>
+      <pubDate>Sat, 20 Mar 2027 10:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, March 20, 2027, 10:00 AM - 3:00 PM PT. Where: Timberline Relays venue (fictional), Inland Northwest. Track and field meet: Timberline Relays.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Ridgeview Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0232-20270320@demo-feeds.annasis</guid>
+      <pubDate>Sat, 20 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, March 20, 2027, 4:00 PM - 6:00 PM PT. Where: Ridgeview Academy (fictional), Ridgeview, WA. Larkspur Ridge Falcons varsity baseball away game against Ridgeview Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Mother-Son Bowling Night</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0116-20270320@demo-feeds.annasis</guid>
+      <pubDate>Sat, 20 Mar 2027 17:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Saturday, March 20, 2027, 5:00 PM - 7:00 PM PT. Where: Lilac Lanes (fictional), Pine Hollow. Mother-Son Bowling Night.</description>
+    </item>
+    <item>
+      <title>Varsity Golf: @ Eagle Crest Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0260-20270322@demo-feeds.annasis</guid>
+      <pubDate>Mon, 22 Mar 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, March 22, 2027, 1:00 PM - 5:00 PM PT. Where: Eagle Crest Academy (fictional), Eagle Crest, ID. Larkspur Ridge Falcons varsity golf away game against Eagle Crest Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Pine Hollow Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0233-20270323@demo-feeds.annasis</guid>
+      <pubDate>Tue, 23 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, March 23, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Pine Hollow Prep.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: vs Mount Carmel Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0249-20270323@demo-feeds.annasis</guid>
+      <pubDate>Tue, 23 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, March 23, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Softball Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity softball home game against Mount Carmel Academy.</description>
+    </item>
+    <item>
+      <title>End of Third Quarter</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0021-20270325@demo-feeds.annasis</guid>
+      <pubDate>Thu, 25 Mar 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, March 25, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. End of Third Quarter.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Mount Carmel Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0234-20270325@demo-feeds.annasis</guid>
+      <pubDate>Thu, 25 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, March 25, 2027, 4:00 PM - 6:00 PM PT. Where: Mount Carmel Academy (fictional), Coeur d&#x27;Alene area, ID. Larkspur Ridge Falcons varsity baseball away game against Mount Carmel Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: @ St. Brendan&#x27;s Prep (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0250-20270325@demo-feeds.annasis</guid>
+      <pubDate>Thu, 25 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, March 25, 2027, 4:00 PM - 6:00 PM PT. Where: St. Brendan&#x27;s Prep (fictional), Liberty Falls, WA. Larkspur Ridge Falcons varsity softball away game against St. Brendan&#x27;s Prep. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Good Friday - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0013-20270326@demo-feeds.annasis</guid>
+      <pubDate>Fri, 26 Mar 2027 00:00:00 -0700</pubDate>
+      <category>Holiday</category>
+      <description>When: Friday, March 26, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Good Friday - No School.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs St. Brendan&#x27;s Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0235-20270327@demo-feeds.annasis</guid>
+      <pubDate>Sat, 27 Mar 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, March 27, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against St. Brendan&#x27;s Prep.</description>
+    </item>
+    <item>
+      <title>Easter Sunday</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0014-20270328@demo-feeds.annasis</guid>
+      <pubDate>Sun, 28 Mar 2027 00:00:00 -0700</pubDate>
+      <category>Holiday</category>
+      <description>When: Sunday, March 28, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Easter Sunday.</description>
+    </item>
+    <item>
+      <title>Spring Break - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0015-20270329@demo-feeds.annasis</guid>
+      <pubDate>Mon, 29 Mar 2027 00:00:00 -0700</pubDate>
+      <category>Holiday</category>
+      <description>When: Mon, Mar 29, 2027 - Fri, Apr 2, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring Break - No School.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Silver Lake Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0236-20270403@demo-feeds.annasis</guid>
+      <pubDate>Sat, 03 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, April 3, 2027, 4:00 PM - 6:00 PM PT. Where: Silver Lake Christian (fictional), Silver Lake, WA. Larkspur Ridge Falcons varsity baseball away game against Silver Lake Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Golf: vs Pine Hollow Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0261-20270405@demo-feeds.annasis</guid>
+      <pubDate>Mon, 05 Apr 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, April 5, 2027, 1:00 PM - 5:00 PM PT. Where: Pine Hollow Golf Club (fictional). Larkspur Ridge Falcons varsity golf home game against Pine Hollow Prep.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Cedar Valley Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0237-20270406@demo-feeds.annasis</guid>
+      <pubDate>Tue, 06 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, April 6, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Cedar Valley Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: vs Eagle Crest Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0251-20270406@demo-feeds.annasis</guid>
+      <pubDate>Tue, 06 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, April 6, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Softball Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity softball home game against Eagle Crest Academy.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Northgate Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0238-20270408@demo-feeds.annasis</guid>
+      <pubDate>Thu, 08 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, April 8, 2027, 4:00 PM - 6:00 PM PT. Where: Northgate Christian School (fictional), Northgate, WA. Larkspur Ridge Falcons varsity baseball away game against Northgate Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: @ Northgate Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0252-20270408@demo-feeds.annasis</guid>
+      <pubDate>Thu, 08 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, April 8, 2027, 4:00 PM - 6:00 PM PT. Where: Northgate Christian School (fictional), Northgate, WA. Larkspur Ridge Falcons varsity softball away game against Northgate Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Report Cards Available</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0024-20270409@demo-feeds.annasis</guid>
+      <pubDate>Fri, 09 Apr 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Friday, April 9, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Report Cards Available.</description>
+    </item>
+    <item>
+      <title>Spring Open House &amp; Campus Tours</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0104-20270410@demo-feeds.annasis</guid>
+      <pubDate>Sat, 10 Apr 2027 10:00:00 -0700</pubDate>
+      <category>Admissions</category>
+      <description>When: Saturday, April 10, 2027, 10:00 AM - 12:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring Open House &amp; Campus Tours.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: Pine Hollow Invitational</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0269-20270410@demo-feeds.annasis</guid>
+      <pubDate>Sat, 10 Apr 2027 10:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, April 10, 2027, 10:00 AM - 3:00 PM PT. Where: Pine Hollow Invitational venue (fictional), Inland Northwest. Track and field meet: Pine Hollow Invitational.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Eagle Crest Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0239-20270410@demo-feeds.annasis</guid>
+      <pubDate>Sat, 10 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, April 10, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Eagle Crest Academy.</description>
+    </item>
+    <item>
+      <title>8th Grade Washington D.C. Trip</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0094-20270412@demo-feeds.annasis</guid>
+      <pubDate>Mon, 12 Apr 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Mon, Apr 12, 2027 - Fri, Apr 16, 2027 (all day). Where: Washington, D.C.. 8th Grade Washington D.C. Trip.</description>
+    </item>
+    <item>
+      <title>Varsity Golf: @ St. Brendan&#x27;s Prep (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0262-20270412@demo-feeds.annasis</guid>
+      <pubDate>Mon, 12 Apr 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, April 12, 2027, 1:00 PM - 5:00 PM PT. Where: St. Brendan&#x27;s Prep (fictional), Liberty Falls, WA. Larkspur Ridge Falcons varsity golf away game against St. Brendan&#x27;s Prep. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Timberline Classical (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0240-20270413@demo-feeds.annasis</guid>
+      <pubDate>Tue, 13 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, April 13, 2027, 4:00 PM - 6:00 PM PT. Where: Timberline Classical School (fictional), Timberline, WA. Larkspur Ridge Falcons varsity baseball away game against Timberline Classical. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: vs Ridgeview Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0253-20270413@demo-feeds.annasis</guid>
+      <pubDate>Tue, 13 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, April 13, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Softball Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity softball home game against Ridgeview Academy.</description>
+    </item>
+    <item>
+      <title>New Student Enrollment Contracts Due</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0106-20270415@demo-feeds.annasis</guid>
+      <pubDate>Thu, 15 Apr 2027 00:00:00 -0700</pubDate>
+      <category>Admissions</category>
+      <description>When: Thursday, April 15, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. New Student Enrollment Contracts Due.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Harvest Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0241-20270415@demo-feeds.annasis</guid>
+      <pubDate>Thu, 15 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, April 15, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Harvest Christian.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: @ Pine Hollow Prep (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0254-20270415@demo-feeds.annasis</guid>
+      <pubDate>Thu, 15 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, April 15, 2027, 4:00 PM - 6:00 PM PT. Where: Pine Hollow Prep (fictional), Pine Hollow, WA. Larkspur Ridge Falcons varsity softball away game against Pine Hollow Prep. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>History Day Showcase</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0067-20270415@demo-feeds.annasis</guid>
+      <pubDate>Thu, 15 Apr 2027 17:30:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, April 15, 2027, 5:30 PM - 7:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. History Day Showcase.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: Falcon Home Meet</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0270-20270417@demo-feeds.annasis</guid>
+      <pubDate>Sat, 17 Apr 2027 10:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, April 17, 2027, 10:00 AM - 3:00 PM PT. Where: LRCA Track, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Track and field meet: Falcon Home Meet.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Ridgeview Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0242-20270417@demo-feeds.annasis</guid>
+      <pubDate>Sat, 17 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, April 17, 2027, 4:00 PM - 6:00 PM PT. Where: Ridgeview Academy (fictional), Ridgeview, WA. Larkspur Ridge Falcons varsity baseball away game against Ridgeview Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Spring Gala &amp; Dessert Dash</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0108-20270417@demo-feeds.annasis</guid>
+      <pubDate>Sat, 17 Apr 2027 17:30:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Saturday, April 17, 2027, 5:30 PM - 9:30 PM PT. Where: Pine Hollow Event Center (fictional). Spring Gala &amp; Dessert Dash.</description>
+    </item>
+    <item>
+      <title>Spring MAP Growth Testing (Grades 3-11)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0072-20270419@demo-feeds.annasis</guid>
+      <pubDate>Mon, 19 Apr 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Mon, Apr 19, 2027 - Fri, Apr 23, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring MAP Growth Testing (Grades 3-11).</description>
+    </item>
+    <item>
+      <title>Varsity Golf: vs Ridgeview Academy (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0263-20270419@demo-feeds.annasis</guid>
+      <pubDate>Mon, 19 Apr 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, April 19, 2027, 1:00 PM - 5:00 PM PT. Where: Pine Hollow Golf Club (fictional). Larkspur Ridge Falcons varsity golf home game against Ridgeview Academy.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: vs Pine Hollow Prep (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0243-20270420@demo-feeds.annasis</guid>
+      <pubDate>Tue, 20 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, April 20, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Baseball Diamond, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity baseball home game against Pine Hollow Prep.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: vs Timberline Classical (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0255-20270420@demo-feeds.annasis</guid>
+      <pubDate>Tue, 20 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, April 20, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Softball Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity softball home game against Timberline Classical.</description>
+    </item>
+    <item>
+      <title>Varsity Baseball: @ Mount Carmel Academy (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0244-20270422@demo-feeds.annasis</guid>
+      <pubDate>Thu, 22 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, April 22, 2027, 4:00 PM - 6:00 PM PT. Where: Mount Carmel Academy (fictional), Coeur d&#x27;Alene area, ID. Larkspur Ridge Falcons varsity baseball away game against Mount Carmel Academy. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: @ Cedar Valley Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0256-20270422@demo-feeds.annasis</guid>
+      <pubDate>Thu, 22 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, April 22, 2027, 4:00 PM - 6:00 PM PT. Where: Cedar Valley Christian School (fictional), Cedar Valley, WA. Larkspur Ridge Falcons varsity softball away game against Cedar Valley Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Fine Arts Night &amp; Student Art Show</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0059-20270422@demo-feeds.annasis</guid>
+      <pubDate>Thu, 22 Apr 2027 17:30:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>When: Thursday, April 22, 2027, 5:30 PM - 7:30 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Fine Arts Night &amp; Student Art Show.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: Eagle Crest Invite</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0271-20270424@demo-feeds.annasis</guid>
+      <pubDate>Sat, 24 Apr 2027 10:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, April 24, 2027, 10:00 AM - 3:00 PM PT. Where: Eagle Crest Invite venue (fictional), Inland Northwest. Track and field meet: Eagle Crest Invite.</description>
+    </item>
+    <item>
+      <title>Junior/Senior Banquet</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0078-20270424@demo-feeds.annasis</guid>
+      <pubDate>Sat, 24 Apr 2027 18:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Saturday, April 24, 2027, 6:00 PM - 10:00 PM PT. Where: Pine Hollow Event Center (fictional). Junior/Senior Banquet.</description>
+    </item>
+    <item>
+      <title>Varsity Golf: @ Harvest Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0264-20270426@demo-feeds.annasis</guid>
+      <pubDate>Mon, 26 Apr 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, April 26, 2027, 1:00 PM - 5:00 PM PT. Where: Harvest Christian Academy (fictional), Harvest, WA. Larkspur Ridge Falcons varsity golf away game against Harvest Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: vs Silver Lake Christian (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0257-20270427@demo-feeds.annasis</guid>
+      <pubDate>Tue, 27 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Tuesday, April 27, 2027, 4:00 PM - 6:00 PM PT. Where: LRCA Softball Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Larkspur Ridge Falcons varsity softball home game against Silver Lake Christian.</description>
+    </item>
+    <item>
+      <title>7th Grade Field Trip: Ice Age Floods Hike</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0090-20270429@demo-feeds.annasis</guid>
+      <pubDate>Thu, 29 Apr 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, April 29, 2027 (all day). Where: Columbia Plateau Trail (fictional trailhead). Permission slip and sack lunch required. Chaperone sign-ups in the parent portal.</description>
+    </item>
+    <item>
+      <title>Varsity Softball: @ Harvest Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0258-20270429@demo-feeds.annasis</guid>
+      <pubDate>Thu, 29 Apr 2027 16:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Thursday, April 29, 2027, 4:00 PM - 6:00 PM PT. Where: Harvest Christian Academy (fictional), Harvest, WA. Larkspur Ridge Falcons varsity softball away game against Harvest Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>Serve Day: Community Service Projects</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0111-20270430@demo-feeds.annasis</guid>
+      <pubDate>Fri, 30 Apr 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Friday, April 30, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. All grades serve at partner organizations around Pine Hollow.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: League Championship</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0272-20270501@demo-feeds.annasis</guid>
+      <pubDate>Sat, 01 May 2027 10:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, May 1, 2027, 10:00 AM - 3:00 PM PT. Where: League Championship venue (fictional), Inland Northwest. Track and field meet: League Championship.</description>
+    </item>
+    <item>
+      <title>AP Exams</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0073-20270503@demo-feeds.annasis</guid>
+      <pubDate>Mon, 03 May 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Mon, May 3, 2027 - Fri, May 14, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. AP Exams.</description>
+    </item>
+    <item>
+      <title>Teacher Appreciation Week</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0109-20270503@demo-feeds.annasis</guid>
+      <pubDate>Mon, 03 May 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, May 3, 2027 - Fri, May 7, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Teacher Appreciation Week.</description>
+    </item>
+    <item>
+      <title>Varsity Golf: vs Timberline Classical (Home)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0265-20270503@demo-feeds.annasis</guid>
+      <pubDate>Mon, 03 May 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, May 3, 2027, 1:00 PM - 5:00 PM PT. Where: Pine Hollow Golf Club (fictional). Larkspur Ridge Falcons varsity golf home game against Timberline Classical.</description>
+    </item>
+    <item>
+      <title>National Day of Prayer Gathering</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0110-20270506@demo-feeds.annasis</guid>
+      <pubDate>Thu, 06 May 2027 07:30:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Thursday, May 6, 2027, 7:30 AM - 8:15 AM PT. Where: Flagpole, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. National Day of Prayer Gathering.</description>
+    </item>
+    <item>
+      <title>Middle School Musical: Annie</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0054-20270506@demo-feeds.annasis</guid>
+      <pubDate>Thu, 06 May 2027 19:00:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>When: Thursday, May 6, 2027, 7:00 PM - 9:00 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Middle School Musical: Annie.</description>
+    </item>
+    <item>
+      <title>Middle School Musical: Annie</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0055-20270507@demo-feeds.annasis</guid>
+      <pubDate>Fri, 07 May 2027 19:00:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>When: Friday, May 7, 2027, 7:00 PM - 9:00 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Middle School Musical: Annie.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: Sub-District Meet</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0273-20270508@demo-feeds.annasis</guid>
+      <pubDate>Sat, 08 May 2027 10:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, May 8, 2027, 10:00 AM - 3:00 PM PT. Where: Sub-District Meet venue (fictional), Inland Northwest. Track and field meet: Sub-District Meet.</description>
+    </item>
+    <item>
+      <title>Middle School Musical: Annie (Matinee)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0056-20270508@demo-feeds.annasis</guid>
+      <pubDate>Sat, 08 May 2027 14:00:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>When: Saturday, May 8, 2027, 2:00 PM - 4:00 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Middle School Musical: Annie (Matinee).</description>
+    </item>
+    <item>
+      <title>Varsity Golf: @ Northgate Christian (Away)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0266-20270510@demo-feeds.annasis</guid>
+      <pubDate>Mon, 10 May 2027 13:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, May 10, 2027, 1:00 PM - 5:00 PM PT. Where: Northgate Christian School (fictional), Northgate, WA. Larkspur Ridge Falcons varsity golf away game against Northgate Christian. Team bus departs 90 minutes before start.</description>
+    </item>
+    <item>
+      <title>6th Grade Outdoor School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0093-20270511@demo-feeds.annasis</guid>
+      <pubDate>Tue, 11 May 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Tue, May 11, 2027 - Thu, May 13, 2027 (all day). Where: Camp Cedar Lake (fictional), Idaho. Three-day outdoor education trip.</description>
+    </item>
+    <item>
+      <title>Spring Band &amp; Orchestra Concert</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0057-20270513@demo-feeds.annasis</guid>
+      <pubDate>Thu, 13 May 2027 18:30:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>When: Thursday, May 13, 2027, 6:30 PM - 8:00 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring Band &amp; Orchestra Concert.</description>
+    </item>
+    <item>
+      <title>Track &amp; Field: District Championship</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0274-20270515@demo-feeds.annasis</guid>
+      <pubDate>Sat, 15 May 2027 10:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Saturday, May 15, 2027, 10:00 AM - 3:00 PM PT. Where: District Championship venue (fictional), Inland Northwest. Track and field meet: District Championship.</description>
+    </item>
+    <item>
+      <title>Spring Choir Concert</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0058-20270518@demo-feeds.annasis</guid>
+      <pubDate>Tue, 18 May 2027 18:30:00 -0700</pubDate>
+      <category>Arts</category>
+      <description>When: Tuesday, May 18, 2027, 6:30 PM - 8:00 PM PT. Where: Grace Fellowship Church (fictional), 220 Meadow Ln, Pine Hollow, WA. Spring Choir Concert.</description>
+    </item>
+    <item>
+      <title>1st Grade Field Trip: Zoo</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0091-20270520@demo-feeds.annasis</guid>
+      <pubDate>Thu, 20 May 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Thursday, May 20, 2027 (all day). Where: Cat Tales Wildlife Park (fictional). Permission slip and sack lunch required. Chaperone sign-ups in the parent portal.</description>
+    </item>
+    <item>
+      <title>Early Release - 12:30 PM Dismissal</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0030-20270521@demo-feeds.annasis</guid>
+      <pubDate>Fri, 21 May 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Friday, May 21, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Students dismissed at 12:30 PM for faculty collaboration.</description>
+    </item>
+    <item>
+      <title>High School Biology Field Study</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0092-20270526@demo-feeds.annasis</guid>
+      <pubDate>Wed, 26 May 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Wednesday, May 26, 2027 (all day). Where: Turnbull Wetlands Preserve (fictional). Permission slip and sack lunch required. Chaperone sign-ups in the parent portal.</description>
+    </item>
+    <item>
+      <title>Yearbook Distribution</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0117-20270527@demo-feeds.annasis</guid>
+      <pubDate>Thu, 27 May 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Thursday, May 27, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Yearbook Distribution.</description>
+    </item>
+    <item>
+      <title>State Track &amp; Field Championships</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0140-20270528@demo-feeds.annasis</guid>
+      <pubDate>Fri, 28 May 2027 00:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Fri, May 28, 2027 - Sat, May 29, 2027 (all day). Where: State Championship Stadium (fictional), Cheney, WA. State Track &amp; Field Championships.</description>
+    </item>
+    <item>
+      <title>Memorial Day - No School</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0016-20270531@demo-feeds.annasis</guid>
+      <pubDate>Mon, 31 May 2027 00:00:00 -0700</pubDate>
+      <category>Holiday</category>
+      <description>When: Monday, May 31, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Memorial Day - No School.</description>
+    </item>
+    <item>
+      <title>Senior Awards Night</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0079-20270601@demo-feeds.annasis</guid>
+      <pubDate>Tue, 01 Jun 2027 18:30:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Tuesday, June 1, 2027, 6:30 PM - 8:30 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Senior Awards Night.</description>
+    </item>
+    <item>
+      <title>High School Final Exams</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0075-20270602@demo-feeds.annasis</guid>
+      <pubDate>Wed, 02 Jun 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Wed, Jun 2, 2027 - Fri, Jun 4, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. High School Final Exams.</description>
+    </item>
+    <item>
+      <title>Spring Sports Awards Night</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0136-20270602@demo-feeds.annasis</guid>
+      <pubDate>Wed, 02 Jun 2027 18:30:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Wednesday, June 2, 2027, 6:30 PM - 8:00 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Spring Sports Awards Night.</description>
+    </item>
+    <item>
+      <title>Baccalaureate Service</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0080-20270603@demo-feeds.annasis</guid>
+      <pubDate>Thu, 03 Jun 2027 19:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Thursday, June 3, 2027, 7:00 PM - 8:30 PM PT. Where: Grace Fellowship Church (fictional), 220 Meadow Ln, Pine Hollow, WA. Baccalaureate Service.</description>
+    </item>
+    <item>
+      <title>Field Day (PreK-5)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0084-20270604@demo-feeds.annasis</guid>
+      <pubDate>Fri, 04 Jun 2027 09:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Friday, June 4, 2027, 9:00 AM - 2:00 PM PT. Where: LRCA Falcon Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Field Day (PreK-5).</description>
+    </item>
+    <item>
+      <title>Commencement - Class of 2027</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0081-20270605@demo-feeds.annasis</guid>
+      <pubDate>Sat, 05 Jun 2027 13:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Saturday, June 5, 2027, 1:00 PM - 3:00 PM PT. Where: Grace Fellowship Church (fictional), 220 Meadow Ln, Pine Hollow, WA. Graduation ceremony for the Class of 2027. Reception to follow.</description>
+    </item>
+    <item>
+      <title>Eighth Grade Promotion</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0082-20270607@demo-feeds.annasis</guid>
+      <pubDate>Mon, 07 Jun 2027 18:30:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Monday, June 7, 2027, 6:30 PM - 8:00 PM PT. Where: Fellowship Hall Auditorium, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Eighth Grade Promotion.</description>
+    </item>
+    <item>
+      <title>Kindergarten Celebration</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0083-20270608@demo-feeds.annasis</guid>
+      <pubDate>Tue, 08 Jun 2027 10:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Tuesday, June 8, 2027, 10:00 AM - 11:00 AM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Kindergarten Celebration.</description>
+    </item>
+    <item>
+      <title>Last Day of School (11:30 AM dismissal)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0002-20270609@demo-feeds.annasis</guid>
+      <pubDate>Wed, 09 Jun 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Wednesday, June 9, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Last day of the 2026-27 school year. Early dismissal at 11:30 AM.</description>
+    </item>
+    <item>
+      <title>Juneteenth - Office Closed</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0017-20270618@demo-feeds.annasis</guid>
+      <pubDate>Fri, 18 Jun 2027 00:00:00 -0700</pubDate>
+      <category>Holiday</category>
+      <description>When: Friday, June 18, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Juneteenth - Office Closed.</description>
+    </item>
+    <item>
+      <title>Final Report Cards Available</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0025-20270618@demo-feeds.annasis</guid>
+      <pubDate>Fri, 18 Jun 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Friday, June 18, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Final Report Cards Available.</description>
+    </item>
+    <item>
+      <title>Summer Camp: Basketball Skills Camp</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0123-20270621@demo-feeds.annasis</guid>
+      <pubDate>Mon, 21 Jun 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Jun 21, 2027 - Fri, Jun 25, 2027 (all day). Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly summer camp for students entering grades K-8, 9:00 AM - 3:00 PM.</description>
+    </item>
+    <item>
+      <title>Summer Camp: STEM &amp; Robotics Camp</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0124-20270628@demo-feeds.annasis</guid>
+      <pubDate>Mon, 28 Jun 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Jun 28, 2027 - Fri, Jul 2, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly summer camp for students entering grades K-8, 9:00 AM - 3:00 PM.</description>
+    </item>
+    <item>
+      <title>Independence Day - Office Closed</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0018-20270705@demo-feeds.annasis</guid>
+      <pubDate>Mon, 05 Jul 2027 00:00:00 -0700</pubDate>
+      <category>Holiday</category>
+      <description>When: Monday, July 5, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Independence Day - Office Closed.</description>
+    </item>
+    <item>
+      <title>Summer Camp: Art Explorers Camp</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0125-20270705@demo-feeds.annasis</guid>
+      <pubDate>Mon, 05 Jul 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Jul 5, 2027 - Fri, Jul 9, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly summer camp for students entering grades K-8, 9:00 AM - 3:00 PM.</description>
+    </item>
+    <item>
+      <title>Falcon Day Camp (continuing)</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0130-20270706@demo-feeds.annasis</guid>
+      <pubDate>Tue, 06 Jul 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Tue, Jul 6, 2027 - Fri, Aug 6, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Full-day camp Monday-Friday, 7:30 AM - 5:30 PM.</description>
+    </item>
+    <item>
+      <title>Summer Camp: Worship Arts Camp</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0126-20270712@demo-feeds.annasis</guid>
+      <pubDate>Mon, 12 Jul 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Jul 12, 2027 - Fri, Jul 16, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly summer camp for students entering grades K-8, 9:00 AM - 3:00 PM.</description>
+    </item>
+    <item>
+      <title>Summer Camp: Volleyball Camp</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0127-20270719@demo-feeds.annasis</guid>
+      <pubDate>Mon, 19 Jul 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Jul 19, 2027 - Fri, Jul 23, 2027 (all day). Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly summer camp for students entering grades K-8, 9:00 AM - 3:00 PM.</description>
+    </item>
+    <item>
+      <title>Summer Camp: Falcon Day Camp</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0128-20270726@demo-feeds.annasis</guid>
+      <pubDate>Mon, 26 Jul 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Jul 26, 2027 - Fri, Jul 30, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly summer camp for students entering grades K-8, 9:00 AM - 3:00 PM.</description>
+    </item>
+    <item>
+      <title>Supply Lists Posted for 2027-28</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0120-20270802@demo-feeds.annasis</guid>
+      <pubDate>Mon, 02 Aug 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Monday, August 2, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Supply Lists Posted for 2027-28.</description>
+    </item>
+    <item>
+      <title>Summer Camp: Soccer Camp</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0129-20270802@demo-feeds.annasis</guid>
+      <pubDate>Mon, 02 Aug 2027 00:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Mon, Aug 2, 2027 - Fri, Aug 6, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Weekly summer camp for students entering grades K-8, 9:00 AM - 3:00 PM.</description>
+    </item>
+    <item>
+      <title>Fall Sports Practices Begin</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0131-20270816@demo-feeds.annasis</guid>
+      <pubDate>Mon, 16 Aug 2027 00:00:00 -0700</pubDate>
+      <category>Athletics</category>
+      <description>When: Monday, August 16, 2027 (all day). Where: LRCA Falcon Field, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Fall Sports Practices Begin.</description>
+    </item>
+    <item>
+      <title>Back-to-School Night 2027</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0121-20270824@demo-feeds.annasis</guid>
+      <pubDate>Tue, 24 Aug 2027 18:00:00 -0700</pubDate>
+      <category>Community</category>
+      <description>When: Tuesday, August 24, 2027, 6:00 PM - 7:30 PM PT. Where: LRCA Main Gym, Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. Back-to-School Night 2027.</description>
+    </item>
+    <item>
+      <title>First Day of School 2027-28</title>
+      <link>https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/index.html#calendar</link>
+      <guid isPermaLink="false">lrca-0122-20270825@demo-feeds.annasis</guid>
+      <pubDate>Wed, 25 Aug 2027 00:00:00 -0700</pubDate>
+      <category>Academic</category>
+      <description>When: Wednesday, August 25, 2027 (all day). Where: Larkspur Ridge Christian Academy, 4100 N Falcon Way, Pine Hollow, WA. First Day of School 2027-28.</description>
+    </item>
+  </channel>
+</rss>
