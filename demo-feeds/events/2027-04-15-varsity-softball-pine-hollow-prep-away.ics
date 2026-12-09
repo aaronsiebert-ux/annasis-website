@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AnnaSIS//Demo Feeds//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:lrca-0254-20270415@demo-feeds.annasis
+DTSTAMP:20261209T211150Z
+DTSTART;TZID=America/Los_Angeles:20270415T160000
+DTEND;TZID=America/Los_Angeles:20270415T180000
+SUMMARY:Varsity Softball: @ Pine Hollow Prep (Away)
+DESCRIPTION:Larkspur Ridge Falcons varsity softball away game against Pine 
+ Hollow Prep. Team bus departs 90 minutes before start.
+LOCATION:Pine Hollow Prep (fictional)\, Pine Hollow\, WA
+CATEGORIES:Athletics
+STATUS:CONFIRMED
+URL:https://aaronsiebert-ux.github.io/annasis-website/demo-feeds/events/202
+ 7-04-15-varsity-softball-pine-hollow-prep-away.html
+END:VEVENT
+END:VCALENDAR
