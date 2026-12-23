@@ -1226,9 +1226,9 @@
             },
             sgo: {
                 topic: 'SGO',
-                keywords: ['sgo', 'scholarship granting organization', 'scholarship granting organizations', 'sgo software', 'sgo framework', 'tax credit scholarship', 'education freedom tax credit'],
+                keywords: ['sgo', 'scholarship granting organization', 'scholarship granting organizations', 'sgo software', 'sgo framework', 'tax credit scholarship', 'education freedom tax credit', 'byo-sgo', 'bring your own sgo', 'white label sgo', 'managed sgo'],
                 text: 'SGO is a standalone Elective. The AnnaSIS SGO framework establishes a workflow for supporting small to large Scholarship Granting Organizations donations and awards, with all the necessary tools to support a minimized workflow for private and larger publicly shared SGOs. One school or a connected network of independent schools can track gifts, accept one household application, record awards by a named reviewer, post awards directly to the family tuition bill, and run SGO reports from the same records.',
-                links: [{ label: 'See SGO', href: U.education + '#sgo' }, { label: 'See Network', href: 'network.html' }, { label: 'Request a meeting', href: U.contact }]
+                links: [{ label: 'Managed or BYO-SGO', href: 'sgo.html' }, { label: 'See SGO', href: U.education + '#sgo' }, { label: 'See Network', href: 'network.html' }, { label: 'Request a meeting', href: U.contact }]
             },
             aid: {
                 topic: 'Scholarships & Aid',
